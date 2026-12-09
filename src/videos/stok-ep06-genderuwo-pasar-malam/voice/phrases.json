@@ -1,0 +1,350 @@
+{
+ "duration": 95.585792,
+ "frames30": 2868,
+ "source": "silence-align (cost 4.68)",
+ "segments": [
+  [
+   0.0,
+   16.243792
+  ],
+  [
+   16.642792,
+   25.426208
+  ],
+  [
+   26.000583,
+   29.425208
+  ],
+  [
+   30.109,
+   40.532292
+  ],
+  [
+   40.902542,
+   43.172292
+  ],
+  [
+   43.513458,
+   45.553167
+  ],
+  [
+   45.860458,
+   48.22775
+  ],
+  [
+   48.523917,
+   58.522958
+  ],
+  [
+   58.783958,
+   60.479083
+  ],
+  [
+   60.816708,
+   66.612375
+  ],
+  [
+   66.894667,
+   69.190917
+  ],
+  [
+   69.677833,
+   72.322208
+  ],
+  [
+   72.643625,
+   77.118875
+  ],
+  [
+   77.411917,
+   78.672417
+  ],
+  [
+   79.033458,
+   81.616917
+  ],
+  [
+   81.997292,
+   84.291458
+  ],
+  [
+   84.548417,
+   89.45775
+  ],
+  [
+   89.826417,
+   91.971958
+  ],
+  [
+   92.445917,
+   95.585792
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Pembeli itu tidak pernah bicara.",
+   "s": 0.0,
+   "e": 2.015
+  },
+  {
+   "text": "Ia membayar dengan daun.",
+   "s": 2.015,
+   "e": 3.542
+  },
+  {
+   "text": "Bu Lastri jualan mainan di pasar malam ini.",
+   "s": 3.542,
+   "e": 6.229
+  },
+  {
+   "text": "Lapaknya kecil di ujung deretan,",
+   "s": 6.229,
+   "e": 8.244
+  },
+  {
+   "text": "lampunya hangat,",
+   "s": 8.244,
+   "e": 9.282
+  },
+  {
+   "text": "mejanya penuh boneka kain dan mobil-mobilan kayu.",
+   "s": 9.282,
+   "e": 12.336
+  },
+  {
+   "text": "Tiap malam lapaknya ramai,",
+   "s": 12.336,
+   "e": 13.984
+  },
+  {
+   "text": "anak-anak pulang dengan mainan baru.",
+   "s": 13.984,
+   "e": 16.244
+  },
+  {
+   "text": "Tengah malam,",
+   "s": 16.643,
+   "e": 17.547
+  },
+  {
+   "text": "saat lapak lain sudah tutup,",
+   "s": 17.547,
+   "e": 19.42
+  },
+  {
+   "text": "sosok itu datang.",
+   "s": 19.42,
+   "e": 20.582
+  },
+  {
+   "text": "Sosok besar berbulu,",
+   "s": 20.582,
+   "e": 21.939
+  },
+  {
+   "text": "bahunya lebar,",
+   "s": 21.939,
+   "e": 22.907
+  },
+  {
+   "text": "berdiri diam di depan lapak Bu Lastri.",
+   "s": 22.907,
+   "e": 25.426
+  },
+  {
+   "text": "Ia tidak bicara,",
+   "s": 26.001,
+   "e": 26.896
+  },
+  {
+   "text": "hanya meletakkan daun-daun kering di atas meja.",
+   "s": 26.896,
+   "e": 29.425
+  },
+  {
+   "text": "Bu Lastri takut.",
+   "s": 30.109,
+   "e": 31.17
+  },
+  {
+   "text": "Tapi tiap kali sosok itu datang,",
+   "s": 31.17,
+   "e": 33.23
+  },
+  {
+   "text": "dagangannya habis sebelum pasar tutup.",
+   "s": 33.23,
+   "e": 35.664
+  },
+  {
+   "text": "Mainan di mejanya laku semua,",
+   "s": 35.664,
+   "e": 37.536
+  },
+  {
+   "text": "bahkan yang berdebu di pojok.",
+   "s": 37.536,
+   "e": 39.409
+  },
+  {
+   "text": "Dan pagi harinya,",
+   "s": 39.409,
+   "e": 40.532
+  },
+  {
+   "text": "daun-daun kering itu sudah berubah jadi uang.",
+   "s": 40.903,
+   "e": 43.172
+  },
+  {
+   "text": "Bu Lastri sudah hafal aturannya.",
+   "s": 43.513,
+   "e": 45.553
+  },
+  {
+   "text": "Ambil daunnya,",
+   "s": 45.86,
+   "e": 46.771
+  },
+  {
+   "text": "jangan menatap matanya.",
+   "s": 46.771,
+   "e": 48.228
+  },
+  {
+   "text": "Matanya besar,",
+   "s": 48.524,
+   "e": 49.524
+  },
+  {
+   "text": "merah,",
+   "s": 49.524,
+   "e": 49.99
+  },
+  {
+   "text": "menyala di kegelapan.",
+   "s": 49.99,
+   "e": 51.457
+  },
+  {
+   "text": "Sekali menatap,",
+   "s": 51.457,
+   "e": 52.524
+  },
+  {
+   "text": "uang itu tidak akan pernah jadi uang lagi.",
+   "s": 52.524,
+   "e": 55.39
+  },
+  {
+   "text": "Malam ini,",
+   "s": 55.39,
+   "e": 56.123
+  },
+  {
+   "text": "sebuah boneka kain jatuh dari meja.",
+   "s": 56.123,
+   "e": 58.523
+  },
+  {
+   "text": "Bu Lastri membungkuk mengambilnya.",
+   "s": 58.784,
+   "e": 60.479
+  },
+  {
+   "text": "Waktu ia mendongak,",
+   "s": 60.817,
+   "e": 62.077
+  },
+  {
+   "text": "sosok itu sudah berdiri lebih dekat.",
+   "s": 62.077,
+   "e": 64.408
+  },
+  {
+   "text": "Tanpa sengaja,",
+   "s": 64.408,
+   "e": 65.352
+  },
+  {
+   "text": "ia menatap matanya.",
+   "s": 65.352,
+   "e": 66.612
+  },
+  {
+   "text": "Dua mata besar merah menatap balik.",
+   "s": 66.895,
+   "e": 69.191
+  },
+  {
+   "text": "Daun-daun di atas mejanya berubah jadi abu.",
+   "s": 69.678,
+   "e": 72.322
+  },
+  {
+   "text": "Abu kelabu yang beterbangan pelan,",
+   "s": 72.644,
+   "e": 74.881
+  },
+  {
+   "text": "lalu hilang di antara lampu pasar.",
+   "s": 74.881,
+   "e": 77.119
+  },
+  {
+   "text": "Sosok itu tidak bergerak.",
+   "s": 77.412,
+   "e": 78.672
+  },
+  {
+   "text": "Ia hanya berdiri di sana,",
+   "s": 79.033,
+   "e": 80.526
+  },
+  {
+   "text": "menatap Bu Lastri.",
+   "s": 80.526,
+   "e": 81.617
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 81.997,
+   "e": 82.843
+  },
+  {
+   "text": "lapak Bu Lastri kosong.",
+   "s": 82.843,
+   "e": 84.291
+  },
+  {
+   "text": "Tidak ada uang.",
+   "s": 84.548,
+   "e": 85.61
+  },
+  {
+   "text": "Tidak ada abu.",
+   "s": 85.61,
+   "e": 86.605
+  },
+  {
+   "text": "Yang tersisa hanya satu daun di atas meja.",
+   "s": 86.605,
+   "e": 89.458
+  },
+  {
+   "text": "Daun itu masih hijau,",
+   "s": 89.826,
+   "e": 91.175
+  },
+  {
+   "text": "masih basah.",
+   "s": 91.175,
+   "e": 91.972
+  },
+  {
+   "text": "Seperti baru dipetik dari pohon di belakang rumahnya.",
+   "s": 92.446,
+   "e": 95.586
+  }
+ ]
+}
