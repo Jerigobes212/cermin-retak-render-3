@@ -1,0 +1,405 @@
+{
+ "duration": 100.02875,
+ "frames30": 3001,
+ "source": "silence-align (cost 6.32)",
+ "segments": [
+  [
+   0.0,
+   2.078625
+  ],
+  [
+   2.365333,
+   3.353792
+  ],
+  [
+   3.7125,
+   7.347292
+  ],
+  [
+   7.918958,
+   11.205042
+  ],
+  [
+   11.696667,
+   17.906917
+  ],
+  [
+   18.346625,
+   22.3995
+  ],
+  [
+   22.674167,
+   23.067667
+  ],
+  [
+   23.566083,
+   23.785083
+  ],
+  [
+   24.16775,
+   24.545417
+  ],
+  [
+   25.037083,
+   29.106833
+  ],
+  [
+   29.4995,
+   33.790375
+  ],
+  [
+   34.139958,
+   38.352458
+  ],
+  [
+   38.668792,
+   41.080708
+  ],
+  [
+   41.689458,
+   42.758792
+  ],
+  [
+   43.077625,
+   43.728208
+  ],
+  [
+   44.107542,
+   48.977083
+  ],
+  [
+   49.363667,
+   51.236542
+  ],
+  [
+   51.7575,
+   53.319833
+  ],
+  [
+   53.752292,
+   54.912917
+  ],
+  [
+   55.328542,
+   58.618667
+  ],
+  [
+   59.084583,
+   62.926958
+  ],
+  [
+   63.270542,
+   64.784333
+  ],
+  [
+   65.044208,
+   70.196708
+  ],
+  [
+   70.626458,
+   73.475375
+  ],
+  [
+   73.758792,
+   75.109708
+  ],
+  [
+   75.473708,
+   77.696417
+  ],
+  [
+   77.999583,
+   80.789792
+  ],
+  [
+   81.046458,
+   83.072875
+  ],
+  [
+   83.453083,
+   100.02875
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Penumpang terakhir naik jam dua belas.",
+   "s": 0.0,
+   "e": 2.079
+  },
+  {
+   "text": "Ia tidak pernah turun.",
+   "s": 2.365,
+   "e": 3.354
+  },
+  {
+   "text": "Bambang sopir angkot,",
+   "s": 3.712,
+   "e": 4.906
+  },
+  {
+   "text": "ngetem terakhir di terminal yang sudah sepi.",
+   "s": 4.906,
+   "e": 7.347
+  },
+  {
+   "text": "Lampu halte menyala redup,",
+   "s": 7.919,
+   "e": 9.449
+  },
+  {
+   "text": "papan jurusan bergoyang pelan.",
+   "s": 9.449,
+   "e": 11.205
+  },
+  {
+   "text": "Angkotnya kosong.",
+   "s": 11.697,
+   "e": 12.722
+  },
+  {
+   "text": "Bangku-bangku berderet rapi,",
+   "s": 12.722,
+   "e": 14.374
+  },
+  {
+   "text": "pintunya terbuka,",
+   "s": 14.374,
+   "e": 15.4
+  },
+  {
+   "text": "menunggu penumpang yang tak kunjung datang.",
+   "s": 15.4,
+   "e": 17.907
+  },
+  {
+   "text": "Lalu,",
+   "s": 18.347,
+   "e": 18.694
+  },
+  {
+   "text": "dari ujung terminal yang gelap,",
+   "s": 18.694,
+   "e": 20.547
+  },
+  {
+   "text": "terdengar bunyi lompatan pelan.",
+   "s": 20.547,
+   "e": 22.399
+  },
+  {
+   "text": "Duk...",
+   "s": 22.674,
+   "e": 23.068
+  },
+  {
+   "text": "Duk...",
+   "s": 23.566,
+   "e": 23.785
+  },
+  {
+   "text": "Duk...",
+   "s": 24.168,
+   "e": 24.545
+  },
+  {
+   "text": "Sesosok putih melompat mendekat,",
+   "s": 25.037,
+   "e": 26.929
+  },
+  {
+   "text": "lalu duduk di bangku paling belakang.",
+   "s": 26.929,
+   "e": 29.107
+  },
+  {
+   "text": "Kain kafannya rapi,",
+   "s": 29.5,
+   "e": 30.762
+  },
+  {
+   "text": "dua matanya yang besar dan gelap menatap lurus.",
+   "s": 30.762,
+   "e": 33.79
+  },
+  {
+   "text": "Bambang menelan ludah.",
+   "s": 34.14,
+   "e": 35.544
+  },
+  {
+   "text": "Ia menengok ke kaca spion,",
+   "s": 35.544,
+   "e": 37.192
+  },
+  {
+   "text": "dan dari kaca itu,",
+   "s": 37.192,
+   "e": 38.352
+  },
+  {
+   "text": "dua mata gelap itu menatap balik padanya.",
+   "s": 38.669,
+   "e": 41.081
+  },
+  {
+   "text": "Bambang bertanya pelan,",
+   "s": 41.689,
+   "e": 42.759
+  },
+  {
+   "text": "mau ke mana.",
+   "s": 43.078,
+   "e": 43.728
+  },
+  {
+   "text": "Pocong itu diam saja,",
+   "s": 44.108,
+   "e": 45.447
+  },
+  {
+   "text": "mengangkat dua lengannya,",
+   "s": 45.447,
+   "e": 47.029
+  },
+  {
+   "text": "menunjuk ke arah papan jurusan.",
+   "s": 47.029,
+   "e": 48.977
+  },
+  {
+   "text": "Bambang mengikuti arah tunjuk itu.",
+   "s": 49.364,
+   "e": 51.237
+  },
+  {
+   "text": "Papan jurusan itu menunjuk ke sini.",
+   "s": 51.758,
+   "e": 53.32
+  },
+  {
+   "text": "Ke terminal ini juga.",
+   "s": 53.752,
+   "e": 54.913
+  },
+  {
+   "text": "Di atas bangku belakang,",
+   "s": 55.329,
+   "e": 56.772
+  },
+  {
+   "text": "tergeletak selembar uang lusuh.",
+   "s": 56.772,
+   "e": 58.619
+  },
+  {
+   "text": "Di sudutnya,",
+   "s": 59.085,
+   "e": 59.877
+  },
+  {
+   "text": "angka tahun:",
+   "s": 59.877,
+   "e": 60.67
+  },
+  {
+   "text": "seribu sembilan ratus delapan puluh.",
+   "s": 60.67,
+   "e": 62.927
+  },
+  {
+   "text": "Bambang teringat cerita lama.",
+   "s": 63.271,
+   "e": 64.784
+  },
+  {
+   "text": "Dua puluh tahun lalu,",
+   "s": 65.044,
+   "e": 66.189
+  },
+  {
+   "text": "seseorang meninggal di terminal ini,",
+   "s": 66.189,
+   "e": 68.115
+  },
+  {
+   "text": "menunggu angkot yang tak pernah datang.",
+   "s": 68.115,
+   "e": 70.197
+  },
+  {
+   "text": "Ternyata,",
+   "s": 70.626,
+   "e": 71.233
+  },
+  {
+   "text": "tujuan pocong itu terminal ini juga.",
+   "s": 71.233,
+   "e": 73.475
+  },
+  {
+   "text": "Ia hanya ingin pulang.",
+   "s": 73.759,
+   "e": 75.11
+  },
+  {
+   "text": "Bambang menatap kaca spion sekali lagi.",
+   "s": 75.474,
+   "e": 77.696
+  },
+  {
+   "text": "Bangku belakang itu kosong,",
+   "s": 78.0,
+   "e": 79.698
+  },
+  {
+   "text": "tapi di kaca itu,",
+   "s": 79.698,
+   "e": 80.79
+  },
+  {
+   "text": "dua mata gelap masih menatapnya.",
+   "s": 81.046,
+   "e": 83.073
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 83.453,
+   "e": 84.349
+  },
+  {
+   "text": "terminal kembali ramai.",
+   "s": 84.349,
+   "e": 85.885
+  },
+  {
+   "text": "Angkot Bambang penuh penumpang,",
+   "s": 85.885,
+   "e": 87.933
+  },
+  {
+   "text": "bangku-bangku terisi semua.",
+   "s": 87.933,
+   "e": 89.725
+  },
+  {
+   "text": "Tapi setiap kali Bambang menengok ke kaca spion,",
+   "s": 89.725,
+   "e": 92.861
+  },
+  {
+   "text": "bangku paling belakang itu selalu terisi satu.",
+   "s": 92.861,
+   "e": 95.869
+  },
+  {
+   "text": "Dua mata besar gelap menatapnya dari kaca,",
+   "s": 95.869,
+   "e": 98.621
+  },
+  {
+   "text": "seperti sudah pulang.",
+   "s": 98.621,
+   "e": 100.029
+  }
+ ]
+}
