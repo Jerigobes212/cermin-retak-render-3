@@ -1,0 +1,479 @@
+{
+ "duration": 93.692958,
+ "frames30": 2811,
+ "source": "silence-align (cost 5.10)",
+ "segments": [
+  [
+   0.0,
+   1.102708
+  ],
+  [
+   1.610625,
+   3.474083
+  ],
+  [
+   3.925,
+   7.693667
+  ],
+  [
+   8.307875,
+   10.947333
+  ],
+  [
+   11.366125,
+   12.817458
+  ],
+  [
+   13.354458,
+   15.58575
+  ],
+  [
+   16.007417,
+   16.386458
+  ],
+  [
+   16.742,
+   17.137292
+  ],
+  [
+   17.467083,
+   17.846667
+  ],
+  [
+   18.299042,
+   20.574042
+  ],
+  [
+   21.095125,
+   21.814208
+  ],
+  [
+   22.283,
+   23.750542
+  ],
+  [
+   24.04025,
+   25.006875
+  ],
+  [
+   25.554708,
+   27.185542
+  ],
+  [
+   27.490125,
+   28.098958
+  ],
+  [
+   28.491333,
+   28.899375
+  ],
+  [
+   29.224708,
+   29.622375
+  ],
+  [
+   29.935542,
+   30.303958
+  ],
+  [
+   30.779042,
+   33.631583
+  ],
+  [
+   34.08275,
+   36.597417
+  ],
+  [
+   37.111083,
+   39.668208
+  ],
+  [
+   40.215708,
+   42.023792
+  ],
+  [
+   42.417667,
+   43.682208
+  ],
+  [
+   44.133,
+   47.1215
+  ],
+  [
+   47.675958,
+   50.641792
+  ],
+  [
+   50.961,
+   51.424917
+  ],
+  [
+   51.999833,
+   54.343958
+  ],
+  [
+   54.783042,
+   55.582875
+  ],
+  [
+   55.898708,
+   56.827917
+  ],
+  [
+   57.313167,
+   58.327917
+  ],
+  [
+   58.764208,
+   60.380583
+  ],
+  [
+   60.951417,
+   63.553917
+  ],
+  [
+   63.887083,
+   65.1735
+  ],
+  [
+   65.723917,
+   68.367458
+  ],
+  [
+   68.806875,
+   70.181958
+  ],
+  [
+   70.6925,
+   72.203708
+  ],
+  [
+   72.612458,
+   73.573958
+  ],
+  [
+   74.113333,
+   76.546417
+  ],
+  [
+   77.003917,
+   79.748
+  ],
+  [
+   80.248667,
+   81.926083
+  ],
+  [
+   82.356,
+   84.578125
+  ],
+  [
+   85.174417,
+   87.526792
+  ],
+  [
+   87.955458,
+   88.998167
+  ],
+  [
+   89.401458,
+   90.78675
+  ],
+  [
+   91.187042,
+   93.692958
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Sekolah itu kosong.",
+   "s": 0.0,
+   "e": 1.103
+  },
+  {
+   "text": "Suara lompatan itu dari mana?",
+   "s": 1.611,
+   "e": 3.474
+  },
+  {
+   "text": "Pak Min penjaga sekolah dasar itu lembur mengunci kelas satu per satu.",
+   "s": 3.925,
+   "e": 7.694
+  },
+  {
+   "text": "Jam sembilan malam,",
+   "s": 8.308,
+   "e": 9.364
+  },
+  {
+   "text": "semua lampu sudah ia matikan.",
+   "s": 9.364,
+   "e": 10.947
+  },
+  {
+   "text": "Semua pintu sudah ia kunci.",
+   "s": 11.366,
+   "e": 12.817
+  },
+  {
+   "text": "Tapi dari ujung koridor,",
+   "s": 13.354,
+   "e": 14.683
+  },
+  {
+   "text": "terdengar suara.",
+   "s": 14.683,
+   "e": 15.586
+  },
+  {
+   "text": "Duk.",
+   "s": 16.007,
+   "e": 16.386
+  },
+  {
+   "text": "Duk.",
+   "s": 16.742,
+   "e": 17.137
+  },
+  {
+   "text": "Duk.",
+   "s": 17.467,
+   "e": 17.847
+  },
+  {
+   "text": "Seperti seseorang melompat dengan satu kaki.",
+   "s": 18.299,
+   "e": 20.574
+  },
+  {
+   "text": "Pak Min berhenti.",
+   "s": 21.095,
+   "e": 21.814
+  },
+  {
+   "text": "Ia menatap koridor yang gelap.",
+   "s": 22.283,
+   "e": 23.751
+  },
+  {
+   "text": "Tidak ada siapa-siapa.",
+   "s": 24.04,
+   "e": 25.007
+  },
+  {
+   "text": "Lalu suara itu terdengar lagi.",
+   "s": 25.555,
+   "e": 27.186
+  },
+  {
+   "text": "Lebih dekat.",
+   "s": 27.49,
+   "e": 28.099
+  },
+  {
+   "text": "Duk.",
+   "s": 28.491,
+   "e": 28.899
+  },
+  {
+   "text": "Duk.",
+   "s": 29.225,
+   "e": 29.622
+  },
+  {
+   "text": "Duk.",
+   "s": 29.936,
+   "e": 30.304
+  },
+  {
+   "text": "Di ujung koridor,",
+   "s": 30.779,
+   "e": 31.73
+  },
+  {
+   "text": "pintu kelas tiga A terbuka sedikit.",
+   "s": 31.73,
+   "e": 33.632
+  },
+  {
+   "text": "Dari celahnya,",
+   "s": 34.083,
+   "e": 34.94
+  },
+  {
+   "text": "ada cahaya bulan yang masuk.",
+   "s": 34.94,
+   "e": 36.597
+  },
+  {
+   "text": "Pak Min melangkah pelan.",
+   "s": 37.111,
+   "e": 38.416
+  },
+  {
+   "text": "Ia mendorong pintu itu.",
+   "s": 38.416,
+   "e": 39.668
+  },
+  {
+   "text": "Dan di dalam,",
+   "s": 40.216,
+   "e": 40.882
+  },
+  {
+   "text": "di bangku paling depan,",
+   "s": 40.882,
+   "e": 42.024
+  },
+  {
+   "text": "duduk seorang anak kecil.",
+   "s": 42.418,
+   "e": 43.682
+  },
+  {
+   "text": "Tubuhnya terbungkus kain putih dari kepala sampai kaki.",
+   "s": 44.133,
+   "e": 47.121
+  },
+  {
+   "text": "Di balik kain itu,",
+   "s": 47.676,
+   "e": 48.76
+  },
+  {
+   "text": "dua mata besar gelap menatapnya.",
+   "s": 48.76,
+   "e": 50.642
+  },
+  {
+   "text": "Diam.",
+   "s": 50.961,
+   "e": 51.425
+  },
+  {
+   "text": "Dua lengan kecilnya terlipat rapi di pangkuan.",
+   "s": 52.0,
+   "e": 54.344
+  },
+  {
+   "text": "Ia tidak bergerak.",
+   "s": 54.783,
+   "e": 55.583
+  },
+  {
+   "text": "Ia hanya menatap.",
+   "s": 55.899,
+   "e": 56.828
+  },
+  {
+   "text": "Pak Min ingin lari.",
+   "s": 57.313,
+   "e": 58.328
+  },
+  {
+   "text": "Tapi kakinya tidak mau bergerak.",
+   "s": 58.764,
+   "e": 60.381
+  },
+  {
+   "text": "Anak itu mengangkat satu lengannya,",
+   "s": 60.951,
+   "e": 62.825
+  },
+  {
+   "text": "pelan sekali,",
+   "s": 62.825,
+   "e": 63.554
+  },
+  {
+   "text": "menunjuk ke papan tulis.",
+   "s": 63.887,
+   "e": 65.174
+  },
+  {
+   "text": "Di papan tulis,",
+   "s": 65.724,
+   "e": 66.553
+  },
+  {
+   "text": "ada tulisan kapur yang masih baru.",
+   "s": 66.553,
+   "e": 68.367
+  },
+  {
+   "text": "PR yang belum dikumpulkan.",
+   "s": 68.807,
+   "e": 70.182
+  },
+  {
+   "text": "Di bawahnya,",
+   "s": 70.692,
+   "e": 71.394
+  },
+  {
+   "text": "ada satu nama.",
+   "s": 71.394,
+   "e": 72.204
+  },
+  {
+   "text": "Nama Pak Min.",
+   "s": 72.612,
+   "e": 73.574
+  },
+  {
+   "text": "Dua puluh tahun lalu,",
+   "s": 74.113,
+   "e": 75.163
+  },
+  {
+   "text": "anak itu murid di kelas ini.",
+   "s": 75.163,
+   "e": 76.546
+  },
+  {
+   "text": "Ia meninggal sebelum sempat mengumpulkan PR terakhirnya.",
+   "s": 77.004,
+   "e": 79.748
+  },
+  {
+   "text": "Sejak malam itu,",
+   "s": 80.249,
+   "e": 81.199
+  },
+  {
+   "text": "ia menunggu.",
+   "s": 81.199,
+   "e": 81.926
+  },
+  {
+   "text": "Menunggu gurunya datang mengambil PR itu.",
+   "s": 82.356,
+   "e": 84.578
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 85.174,
+   "e": 85.861
+  },
+  {
+   "text": "bangku paling depan sudah terisi.",
+   "s": 85.861,
+   "e": 87.527
+  },
+  {
+   "text": "Bukan oleh anak itu.",
+   "s": 87.955,
+   "e": 88.998
+  },
+  {
+   "text": "Oleh tas Pak Min sendiri.",
+   "s": 89.401,
+   "e": 90.787
+  },
+  {
+   "text": "Dan PR di papan tulis itu sudah hilang.",
+   "s": 91.187,
+   "e": 93.693
+  }
+ ]
+}
