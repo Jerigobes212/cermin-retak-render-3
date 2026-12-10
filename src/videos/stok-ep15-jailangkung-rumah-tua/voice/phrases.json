@@ -1,0 +1,517 @@
+{
+ "duration": 106.407208,
+ "frames30": 3192,
+ "source": "silence-align (cost 8.20)",
+ "segments": [
+  [
+   0.0,
+   2.753583
+  ],
+  [
+   3.331042,
+   4.846
+  ],
+  [
+   5.486167,
+   8.447125
+  ],
+  [
+   8.803708,
+   14.162333
+  ],
+  [
+   14.984917,
+   16.405667
+  ],
+  [
+   16.863,
+   20.983458
+  ],
+  [
+   21.60025,
+   22.364667
+  ],
+  [
+   22.726375,
+   24.898792
+  ],
+  [
+   25.478458,
+   26.42
+  ],
+  [
+   26.859833,
+   30.23625
+  ],
+  [
+   30.63275,
+   33.117542
+  ],
+  [
+   33.896333,
+   36.311875
+  ],
+  [
+   36.704167,
+   38.816917
+  ],
+  [
+   39.369292,
+   43.147125
+  ],
+  [
+   43.767417,
+   44.877833
+  ],
+  [
+   45.149042,
+   45.758167
+  ],
+  [
+   46.332625,
+   46.993708
+  ],
+  [
+   47.365458,
+   49.199083
+  ],
+  [
+   49.471542,
+   50.207667
+  ],
+  [
+   50.739958,
+   51.792958
+  ],
+  [
+   52.099792,
+   53.479
+  ],
+  [
+   53.921417,
+   56.064042
+  ],
+  [
+   56.335583,
+   56.824667
+  ],
+  [
+   57.397167,
+   58.9395
+  ],
+  [
+   59.344417,
+   60.327792
+  ],
+  [
+   61.042292,
+   62.27925
+  ],
+  [
+   62.79,
+   63.922917
+  ],
+  [
+   64.46425,
+   68.346958
+  ],
+  [
+   68.86525,
+   71.727667
+  ],
+  [
+   72.070917,
+   74.693
+  ],
+  [
+   75.214167,
+   77.088167
+  ],
+  [
+   77.869375,
+   79.037708
+  ],
+  [
+   79.494,
+   81.4265
+  ],
+  [
+   81.708208,
+   83.134917
+  ],
+  [
+   83.444833,
+   84.3865
+  ],
+  [
+   84.733333,
+   86.692542
+  ],
+  [
+   87.2715,
+   89.052583
+  ],
+  [
+   89.837583,
+   91.977125
+  ],
+  [
+   92.322,
+   93.180292
+  ],
+  [
+   93.600417,
+   96.456625
+  ],
+  [
+   96.871375,
+   98.530208
+  ],
+  [
+   98.8455,
+   99.697667
+  ],
+  [
+   99.961708,
+   101.199583
+  ],
+  [
+   101.554083,
+   103.917167
+  ],
+  [
+   104.428208,
+   104.843125
+  ],
+  [
+   105.1585,
+   105.568125
+  ],
+  [
+   105.837208,
+   106.407208
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Boneka itu tidak pernah ditaruh di kursi goyang.",
+   "s": 0.0,
+   "e": 2.754
+  },
+  {
+   "text": "Tadi malam,",
+   "s": 3.331,
+   "e": 4.089
+  },
+  {
+   "text": "ia di sana.",
+   "s": 4.089,
+   "e": 4.846
+  },
+  {
+   "text": "Dimas mahasiswa kos di rumah tua pinggir desa,",
+   "s": 5.486,
+   "e": 8.447
+  },
+  {
+   "text": "menemukan boneka kayu kecil di loteng,",
+   "s": 8.804,
+   "e": 10.894
+  },
+  {
+   "text": "saat ia membereskan barang-barang peninggalan pemilik rumah.",
+   "s": 10.894,
+   "e": 14.162
+  },
+  {
+   "text": "Boneka itu jailangkung.",
+   "s": 14.985,
+   "e": 16.406
+  },
+  {
+   "text": "Badannya dari kayu,",
+   "s": 16.863,
+   "e": 18.151
+  },
+  {
+   "text": "tangannya dua,",
+   "s": 18.151,
+   "e": 19.116
+  },
+  {
+   "text": "kaku seperti ranting kering.",
+   "s": 19.116,
+   "e": 20.983
+  },
+  {
+   "text": "Di wajahnya,",
+   "s": 21.6,
+   "e": 22.365
+  },
+  {
+   "text": "dua mata besar digambar dengan arang.",
+   "s": 22.726,
+   "e": 24.899
+  },
+  {
+   "text": "Dimas tertawa.",
+   "s": 25.478,
+   "e": 26.42
+  },
+  {
+   "text": "Iseng,",
+   "s": 26.86,
+   "e": 27.306
+  },
+  {
+   "text": "ia memanggil namanya,",
+   "s": 27.306,
+   "e": 28.707
+  },
+  {
+   "text": "tiga kali,",
+   "s": 28.707,
+   "e": 29.408
+  },
+  {
+   "text": "pelan-pelan,",
+   "s": 29.408,
+   "e": 30.236
+  },
+  {
+   "text": "seperti yang pernah ia dengar dari cerita orang tua.",
+   "s": 30.633,
+   "e": 33.118
+  },
+  {
+   "text": "Malam itu,",
+   "s": 33.896,
+   "e": 34.578
+  },
+  {
+   "text": "rumah tua itu sunyi sekali,",
+   "s": 34.578,
+   "e": 36.312
+  },
+  {
+   "text": "hanya bunyi jangkrik dari kebun belakang.",
+   "s": 36.704,
+   "e": 38.817
+  },
+  {
+   "text": "Dimas duduk di teras,",
+   "s": 39.369,
+   "e": 40.802
+  },
+  {
+   "text": "membaca buku,",
+   "s": 40.802,
+   "e": 41.714
+  },
+  {
+   "text": "sampai matanya berat.",
+   "s": 41.714,
+   "e": 43.147
+  },
+  {
+   "text": "Saat ia hendak masuk,",
+   "s": 43.767,
+   "e": 44.878
+  },
+  {
+   "text": "ia berhenti.",
+   "s": 45.149,
+   "e": 45.758
+  },
+  {
+   "text": "Di teras,",
+   "s": 46.333,
+   "e": 46.994
+  },
+  {
+   "text": "kursi goyang itu bergerak sendiri,",
+   "s": 47.365,
+   "e": 49.199
+  },
+  {
+   "text": "pelan sekali.",
+   "s": 49.472,
+   "e": 50.208
+  },
+  {
+   "text": "Dan di atasnya...",
+   "s": 50.74,
+   "e": 51.793
+  },
+  {
+   "text": "duduk boneka kayu itu.",
+   "s": 52.1,
+   "e": 53.479
+  },
+  {
+   "text": "Dua mata arangnya menatap Dimas.",
+   "s": 53.921,
+   "e": 56.064
+  },
+  {
+   "text": "Diam...",
+   "s": 56.336,
+   "e": 56.825
+  },
+  {
+   "text": "Lalu,",
+   "s": 57.397,
+   "e": 57.8
+  },
+  {
+   "text": "perlahan sekali,",
+   "s": 57.8,
+   "e": 58.94
+  },
+  {
+   "text": "matanya berkedip.",
+   "s": 59.344,
+   "e": 60.328
+  },
+  {
+   "text": "Dimas mundur selangkah.",
+   "s": 61.042,
+   "e": 62.279
+  },
+  {
+   "text": "Kursi goyang itu berhenti.",
+   "s": 62.79,
+   "e": 63.923
+  },
+  {
+   "text": "Boneka itu tidak bergerak lagi,",
+   "s": 64.464,
+   "e": 66.239
+  },
+  {
+   "text": "seperti semula,",
+   "s": 66.239,
+   "e": 67.127
+  },
+  {
+   "text": "seperti boneka biasa.",
+   "s": 67.127,
+   "e": 68.347
+  },
+  {
+   "text": "Tapi di lantai teras,",
+   "s": 68.865,
+   "e": 70.33
+  },
+  {
+   "text": "ada selembar kertas.",
+   "s": 70.33,
+   "e": 71.728
+  },
+  {
+   "text": "Di atasnya,",
+   "s": 72.071,
+   "e": 72.726
+  },
+  {
+   "text": "tertulis dengan huruf yang gemetar:",
+   "s": 72.726,
+   "e": 74.693
+  },
+  {
+   "text": "\"Jangan panggil aku lagi.\"",
+   "s": 75.214,
+   "e": 77.088
+  },
+  {
+   "text": "Dimas menelan ludah.",
+   "s": 77.869,
+   "e": 79.038
+  },
+  {
+   "text": "Ia mengambil kertas itu,",
+   "s": 79.494,
+   "e": 80.8
+  },
+  {
+   "text": "membalik...",
+   "s": 80.8,
+   "e": 81.427
+  },
+  {
+   "text": "Dan di bawah tulisan itu,",
+   "s": 81.708,
+   "e": 83.135
+  },
+  {
+   "text": "ada baris kedua.",
+   "s": 83.445,
+   "e": 84.386
+  },
+  {
+   "text": "Ditulis dengan tulisan tangannya sendiri:",
+   "s": 84.733,
+   "e": 86.693
+  },
+  {
+   "text": "\"Tapi aku sudah memanggilmu.\"",
+   "s": 87.272,
+   "e": 89.053
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 89.838,
+   "e": 90.606
+  },
+  {
+   "text": "kursi goyang itu kosong.",
+   "s": 90.606,
+   "e": 91.977
+  },
+  {
+   "text": "Bonekanya hilang.",
+   "s": 92.322,
+   "e": 93.18
+  },
+  {
+   "text": "Dimas naik ke loteng untuk mencari boneka itu.",
+   "s": 93.6,
+   "e": 96.457
+  },
+  {
+   "text": "Tapi pintu loteng terkunci...",
+   "s": 96.871,
+   "e": 98.53
+  },
+  {
+   "text": "dari dalam.",
+   "s": 98.846,
+   "e": 99.698
+  },
+  {
+   "text": "Dan dari balik pintu,",
+   "s": 99.962,
+   "e": 101.2
+  },
+  {
+   "text": "terdengar bunyi kursi goyang berderit pelan.",
+   "s": 101.554,
+   "e": 103.917
+  },
+  {
+   "text": "Krek...",
+   "s": 104.428,
+   "e": 104.843
+  },
+  {
+   "text": "Krek...",
+   "s": 105.159,
+   "e": 105.568
+  },
+  {
+   "text": "Krek...",
+   "s": 105.837,
+   "e": 106.407
+  }
+ ]
+}
