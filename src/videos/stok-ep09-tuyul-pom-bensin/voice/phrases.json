@@ -1,0 +1,444 @@
+{
+ "duration": 103.1215,
+ "frames30": 3094,
+ "source": "silence-align (cost 6.59)",
+ "segments": [
+  [
+   0.0,
+   3.728375
+  ],
+  [
+   4.025833,
+   7.104917
+  ],
+  [
+   7.424125,
+   12.929667
+  ],
+  [
+   13.316167,
+   14.195833
+  ],
+  [
+   14.721208,
+   20.551333
+  ],
+  [
+   20.849208,
+   26.934583
+  ],
+  [
+   27.212917,
+   27.931875
+  ],
+  [
+   28.27775,
+   30.119583
+  ],
+  [
+   30.448542,
+   31.277542
+  ],
+  [
+   31.702333,
+   33.875
+  ],
+  [
+   34.407667,
+   34.760792
+  ],
+  [
+   35.21975,
+   35.568167
+  ],
+  [
+   35.835833,
+   41.140708
+  ],
+  [
+   41.51325,
+   45.009583
+  ],
+  [
+   45.535417,
+   47.90375
+  ],
+  [
+   48.266,
+   49.873625
+  ],
+  [
+   50.221375,
+   55.460833
+  ],
+  [
+   55.766458,
+   58.818167
+  ],
+  [
+   59.408875,
+   62.064792
+  ],
+  [
+   62.438,
+   68.654208
+  ],
+  [
+   69.006333,
+   73.950458
+  ],
+  [
+   74.261917,
+   74.783292
+  ],
+  [
+   75.216833,
+   79.2125
+  ],
+  [
+   79.557875,
+   80.692375
+  ],
+  [
+   81.113833,
+   83.978125
+  ],
+  [
+   84.41525,
+   86.316375
+  ],
+  [
+   86.703042,
+   87.630583
+  ],
+  [
+   87.943083,
+   91.611042
+  ],
+  [
+   91.970583,
+   94.786833
+  ],
+  [
+   95.039792,
+   103.1215
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "CCTV-nya tidak merekam apa-apa.",
+   "s": 0.0,
+   "e": 2.209
+  },
+  {
+   "text": "Uangnya tetap hilang.",
+   "s": 2.209,
+   "e": 3.728
+  },
+  {
+   "text": "Rudi operator pom bensin,",
+   "s": 4.026,
+   "e": 5.845
+  },
+  {
+   "text": "jaga shift malam.",
+   "s": 5.845,
+   "e": 7.105
+  },
+  {
+   "text": "Tiap pagi,",
+   "s": 7.424,
+   "e": 8.145
+  },
+  {
+   "text": "waktu ia menghitung uang di laci kasir,",
+   "s": 8.145,
+   "e": 10.767
+  },
+  {
+   "text": "selalu saja kurang sepuluh ribu.",
+   "s": 10.767,
+   "e": 12.93
+  },
+  {
+   "text": "Pas sepuluh ribu.",
+   "s": 13.316,
+   "e": 14.196
+  },
+  {
+   "text": "Ia sudah menghitungnya tiga kali.",
+   "s": 14.721,
+   "e": 16.974
+  },
+  {
+   "text": "Ia sudah memutar rekaman CCTV.",
+   "s": 16.974,
+   "e": 19.028
+  },
+  {
+   "text": "Tidak ada siapa-siapa.",
+   "s": 19.028,
+   "e": 20.551
+  },
+  {
+   "text": "Malam itu,",
+   "s": 20.849,
+   "e": 21.601
+  },
+  {
+   "text": "Rudi sengaja tidak pulang.",
+   "s": 21.601,
+   "e": 23.447
+  },
+  {
+   "text": "Ia duduk di kios kecil,",
+   "s": 23.447,
+   "e": 25.088
+  },
+  {
+   "text": "di antara dua mesin pompa,",
+   "s": 25.088,
+   "e": 26.935
+  },
+  {
+   "text": "dan menunggu.",
+   "s": 27.213,
+   "e": 27.932
+  },
+  {
+   "text": "Lampu kanopi menyala kuning.",
+   "s": 28.278,
+   "e": 30.12
+  },
+  {
+   "text": "Jalanan sepi.",
+   "s": 30.449,
+   "e": 31.278
+  },
+  {
+   "text": "Tengah malam,",
+   "s": 31.702,
+   "e": 32.524
+  },
+  {
+   "text": "terdengar suara kecil.",
+   "s": 32.524,
+   "e": 33.875
+  },
+  {
+   "text": "Kring.",
+   "s": 34.408,
+   "e": 34.761
+  },
+  {
+   "text": "Kring.",
+   "s": 35.22,
+   "e": 35.568
+  },
+  {
+   "text": "Dari bawah mesin pompa,",
+   "s": 35.836,
+   "e": 37.489
+  },
+  {
+   "text": "anak kecil botak merangkak keluar,",
+   "s": 37.489,
+   "e": 39.901
+  },
+  {
+   "text": "menggenggam koin.",
+   "s": 39.901,
+   "e": 41.141
+  },
+  {
+   "text": "Kepalanya besar.",
+   "s": 41.513,
+   "e": 42.726
+  },
+  {
+   "text": "Matanya besar.",
+   "s": 42.726,
+   "e": 43.797
+  },
+  {
+   "text": "Ia menatap Rudi.",
+   "s": 43.797,
+   "e": 45.01
+  },
+  {
+   "text": "Rudi tidak lari.",
+   "s": 45.535,
+   "e": 46.624
+  },
+  {
+   "text": "Ia tidak berteriak.",
+   "s": 46.624,
+   "e": 47.904
+  },
+  {
+   "text": "Ia hanya menatap anak itu,",
+   "s": 48.266,
+   "e": 49.874
+  },
+  {
+   "text": "dan anak itu menatap balik.",
+   "s": 50.221,
+   "e": 51.908
+  },
+  {
+   "text": "Lalu anak itu mengangkat lengannya,",
+   "s": 51.908,
+   "e": 54.076
+  },
+  {
+   "text": "dan menunjuk ke bawah.",
+   "s": 54.076,
+   "e": 55.461
+  },
+  {
+   "text": "Ke tutup tangki di tanah,",
+   "s": 55.766,
+   "e": 57.353
+  },
+  {
+   "text": "yang lama tidak dibuka.",
+   "s": 57.353,
+   "e": 58.818
+  },
+  {
+   "text": "Rudi berjongkok,",
+   "s": 59.409,
+   "e": 60.312
+  },
+  {
+   "text": "dan mengangkat tutup tangki itu.",
+   "s": 60.312,
+   "e": 62.065
+  },
+  {
+   "text": "Di bawahnya,",
+   "s": 62.438,
+   "e": 63.23
+  },
+  {
+   "text": "ada peti kayu kecil,",
+   "s": 63.23,
+   "e": 64.51
+  },
+  {
+   "text": "penuh koin-koin tua dari tahun seribu sembilan ratus delapan puluh.",
+   "s": 64.51,
+   "e": 68.654
+  },
+  {
+   "text": "Di atasnya,",
+   "s": 69.006,
+   "e": 69.842
+  },
+  {
+   "text": "ada satu koin yang berbeda.",
+   "s": 69.842,
+   "e": 71.792
+  },
+  {
+   "text": "Di koin itu,",
+   "s": 71.792,
+   "e": 72.697
+  },
+  {
+   "text": "tertulis namanya.",
+   "s": 72.697,
+   "e": 73.95
+  },
+  {
+   "text": "Rudi.",
+   "s": 74.262,
+   "e": 74.783
+  },
+  {
+   "text": "Tapi pagi ini,",
+   "s": 75.217,
+   "e": 76.287
+  },
+  {
+   "text": "waktu ia membuka laci kasir,",
+   "s": 76.287,
+   "e": 78.356
+  },
+  {
+   "text": "ia terdiam.",
+   "s": 78.356,
+   "e": 79.213
+  },
+  {
+   "text": "Laci itu penuh.",
+   "s": 79.558,
+   "e": 80.692
+  },
+  {
+   "text": "Penuh koin,",
+   "s": 81.114,
+   "e": 81.932
+  },
+  {
+   "text": "sampai meluber.",
+   "s": 81.932,
+   "e": 83.023
+  },
+  {
+   "text": "Tapi di luar,",
+   "s": 83.023,
+   "e": 83.978
+  },
+  {
+   "text": "pompa nomor tiga tidak menyala.",
+   "s": 84.415,
+   "e": 86.316
+  },
+  {
+   "text": "Lampunya padam.",
+   "s": 86.703,
+   "e": 87.631
+  },
+  {
+   "text": "Dan sejak itu,",
+   "s": 87.943,
+   "e": 88.876
+  },
+  {
+   "text": "pompa nomor tiga tidak pernah menyala lagi.",
+   "s": 88.876,
+   "e": 91.611
+  },
+  {
+   "text": "Dan malam ini,",
+   "s": 91.971,
+   "e": 92.931
+  },
+  {
+   "text": "Rudi masih jaga di kios itu.",
+   "s": 92.931,
+   "e": 94.787
+  },
+  {
+   "text": "Di bawah pompa nomor tiga,",
+   "s": 95.04,
+   "e": 96.954
+  },
+  {
+   "text": "ada jejak kaki kecil.",
+   "s": 96.954,
+   "e": 98.514
+  },
+  {
+   "text": "Jejak kaki yang menuju kios.",
+   "s": 98.514,
+   "e": 100.569
+  },
+  {
+   "text": "Kios yang lampunya baru saja padam.",
+   "s": 100.569,
+   "e": 103.121
+  }
+ ]
+}
