@@ -646,11 +646,19 @@ export class World {
     this.pakmin.mesh.visible = showPakMin;
     if (showPakMin) {
       if (id === 2) {
-        // walks the corridor left -> right, locking doors (4.5 m in 283 f, ~3.7 step cycles)
+        // walks the corridor left -> right, locking doors (v5 re-render 2026-12-10:
+        // Pak Min starts CLOSER so he is clearly in frame from ~f130, not ~f230.
+        // Old walk (-3 -> +1.5, 4.5 m) left the corridor EMPTY for f121-234
+        // (mean luma 0.036 < 0.04 for 114 f) — qc-final FAIL, retention defect
+        // per coordinator decision opsi (a). New walk (-0.68 -> +1.5, 2.18 m):
+        // he fades in with the F1->F2 dissolve already in frame and walks the
+        // rest of the corridor. Step phase scaled to keep step length
+        // (~1.2 m/cycle): 3.7 * 2.18/4.5 = 1.8 cycles. TOTAL/flights/camera/
+        // lighting unchanged. Pillar occlusion (column x=0) now ~f265-300.)
         const wu = smooth((f - 117) / 283);
-        const px = -3 + 4.5 * wu;
+        const px = -0.68 + 2.18 * wu;
         place(this.pakmin, px, 0, -5.5, PAKMIN, this.exprPakMin(2, f), 51,
-          { mode: "stroll", phase: 3.7 * wu });
+          { mode: "stroll", phase: 1.8 * wu });
       } else if (id === 3) {
         // stands still in the corridor, listening toward the 3A door (far end, +x)
         place(this.pakmin, 1.5, 0, -5.5, PAKMIN, this.exprPakMin(3, f), 51,
