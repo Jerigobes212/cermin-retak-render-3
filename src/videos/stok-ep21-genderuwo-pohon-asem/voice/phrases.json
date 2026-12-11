@@ -1,0 +1,398 @@
+{
+ "duration": 92.550083,
+ "frames30": 2777,
+ "source": "silence-align (cost 7.08)",
+ "segments": [
+  [
+   0.0,
+   1.281083
+  ],
+  [
+   1.531208,
+   3.239458
+  ],
+  [
+   3.89875,
+   8.724
+  ],
+  [
+   9.258792,
+   11.590625
+  ],
+  [
+   11.944208,
+   14.352833
+  ],
+  [
+   14.772208,
+   15.828958
+  ],
+  [
+   16.174875,
+   22.434583
+  ],
+  [
+   23.003458,
+   24.414958
+  ],
+  [
+   24.796,
+   27.805917
+  ],
+  [
+   28.395417,
+   30.87375
+  ],
+  [
+   31.134667,
+   31.769708
+  ],
+  [
+   32.069458,
+   35.023292
+  ],
+  [
+   35.6635,
+   38.285583
+  ],
+  [
+   38.590583,
+   40.579417
+  ],
+  [
+   41.227375,
+   44.32275
+  ],
+  [
+   44.791708,
+   46.149042
+  ],
+  [
+   46.45775,
+   48.759125
+  ],
+  [
+   49.021125,
+   50.373292
+  ],
+  [
+   50.757125,
+   52.5625
+  ],
+  [
+   52.840917,
+   55.507125
+  ],
+  [
+   55.824792,
+   57.082625
+  ],
+  [
+   57.687542,
+   62.038167
+  ],
+  [
+   62.481042,
+   63.28275
+  ],
+  [
+   63.769208,
+   66.381625
+  ],
+  [
+   66.757333,
+   68.126958
+  ],
+  [
+   68.530708,
+   73.505417
+  ],
+  [
+   73.95625,
+   75.397375
+  ],
+  [
+   75.854792,
+   82.753417
+  ],
+  [
+   83.078333,
+   83.666625
+  ],
+  [
+   84.159708,
+   89.219917
+  ],
+  [
+   89.478667,
+   92.550083
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Rokoknya habis sendiri.",
+   "s": 0.0,
+   "e": 1.281
+  },
+  {
+   "text": "Ia tidak pernah merokok sebanyak itu.",
+   "s": 1.531,
+   "e": 3.239
+  },
+  {
+   "text": "Yanto,",
+   "s": 3.899,
+   "e": 4.283
+  },
+  {
+   "text": "pemuda kampung itu,",
+   "s": 4.283,
+   "e": 5.379
+  },
+  {
+   "text": "tiap malam nongkrong di bawah pohon asem tua di ujung jalan.",
+   "s": 5.379,
+   "e": 8.724
+  },
+  {
+   "text": "Bangku bambunya sudah di sana sejak ia kecil.",
+   "s": 9.259,
+   "e": 11.591
+  },
+  {
+   "text": "Seminggu ini,",
+   "s": 11.944,
+   "e": 12.809
+  },
+  {
+   "text": "ada yang ikut nongkrong.",
+   "s": 12.809,
+   "e": 14.353
+  },
+  {
+   "text": "Di dahan paling rendah,",
+   "s": 14.772,
+   "e": 15.829
+  },
+  {
+   "text": "duduk sosok besar berbulu.",
+   "s": 16.175,
+   "e": 17.549
+  },
+  {
+   "text": "Diam.",
+   "s": 17.549,
+   "e": 17.854
+  },
+  {
+   "text": "Dua matanya besar dan merah,",
+   "s": 17.854,
+   "e": 19.33
+  },
+  {
+   "text": "menatap Yanto tanpa berkedip.",
+   "s": 19.33,
+   "e": 20.857
+  },
+  {
+   "text": "Yanto pura-pura tidak melihat.",
+   "s": 20.857,
+   "e": 22.435
+  },
+  {
+   "text": "Ia menatap lurus ke depan,",
+   "s": 23.003,
+   "e": 24.415
+  },
+  {
+   "text": "tidak berani menoleh ke atas.",
+   "s": 24.796,
+   "e": 26.946
+  },
+  {
+   "text": "Tiap malam,",
+   "s": 26.946,
+   "e": 27.806
+  },
+  {
+   "text": "rokok di asbaknya berkurang sendiri.",
+   "s": 28.395,
+   "e": 30.528
+  },
+  {
+   "text": "Satu.",
+   "s": 30.528,
+   "e": 30.874
+  },
+  {
+   "text": "Lalu satu lagi.",
+   "s": 31.135,
+   "e": 31.77
+  },
+  {
+   "text": "Padahal ia tidak pernah menyentuhnya.",
+   "s": 32.069,
+   "e": 34.228
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 34.228,
+   "e": 35.023
+  },
+  {
+   "text": "ia menghitung puntung di bawah pohon.",
+   "s": 35.663,
+   "e": 38.286
+  },
+  {
+   "text": "Selalu lebih banyak dari yang ia ingat.",
+   "s": 38.591,
+   "e": 40.579
+  },
+  {
+   "text": "Malam ketujuh,",
+   "s": 41.227,
+   "e": 42.056
+  },
+  {
+   "text": "Yanto memberanikan diri menatap ke atas.",
+   "s": 42.056,
+   "e": 44.323
+  },
+  {
+   "text": "Sosok itu masih di sana.",
+   "s": 44.792,
+   "e": 46.149
+  },
+  {
+   "text": "Dua lengannya yang besar bertumpu di dahan,",
+   "s": 46.458,
+   "e": 48.759
+  },
+  {
+   "text": "diam seperti penjaga.",
+   "s": 49.021,
+   "e": 50.373
+  },
+  {
+   "text": "Dan malam itu,",
+   "s": 50.757,
+   "e": 51.631
+  },
+  {
+   "text": "Yanto mengerti.",
+   "s": 51.631,
+   "e": 52.562
+  },
+  {
+   "text": "Pohon asem ini sudah berdiri seratus tahun.",
+   "s": 52.841,
+   "e": 55.507
+  },
+  {
+   "text": "Sosok itu penjaganya.",
+   "s": 55.825,
+   "e": 57.083
+  },
+  {
+   "text": "Ia hanya marah pada satu hal.",
+   "s": 57.688,
+   "e": 59.405
+  },
+  {
+   "text": "Orang yang membuang sampah di bawah pohonnya.",
+   "s": 59.405,
+   "e": 62.038
+  },
+  {
+   "text": "Yanto menunduk.",
+   "s": 62.481,
+   "e": 63.283
+  },
+  {
+   "text": "Tiap malam,",
+   "s": 63.769,
+   "e": 64.384
+  },
+  {
+   "text": "ia membuang puntung rokoknya ke tanah.",
+   "s": 64.384,
+   "e": 66.382
+  },
+  {
+   "text": "Di bawah pohon itu juga.",
+   "s": 66.757,
+   "e": 68.127
+  },
+  {
+   "text": "Malam itu,",
+   "s": 68.531,
+   "e": 69.198
+  },
+  {
+   "text": "untuk pertama kalinya,",
+   "s": 69.198,
+   "e": 70.593
+  },
+  {
+   "text": "Yanto tidak membuang satu puntung pun ke tanah.",
+   "s": 70.593,
+   "e": 73.505
+  },
+  {
+   "text": "Ia pulang sebelum tengah malam.",
+   "s": 73.956,
+   "e": 75.397
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 75.855,
+   "e": 76.725
+  },
+  {
+   "text": "ia kembali ke pohon itu.",
+   "s": 76.725,
+   "e": 78.279
+  },
+  {
+   "text": "Di bawah pohon,",
+   "s": 78.279,
+   "e": 79.273
+  },
+  {
+   "text": "puntung rokok tersusun rapi,",
+   "s": 79.273,
+   "e": 81.075
+  },
+  {
+   "text": "membentuk namanya sendiri.",
+   "s": 81.075,
+   "e": 82.753
+  },
+  {
+   "text": "Yanto.",
+   "s": 83.078,
+   "e": 83.667
+  },
+  {
+   "text": "Malam ini,",
+   "s": 84.16,
+   "e": 84.815
+  },
+  {
+   "text": "Yanto tidak nongkrong di bawah pohon asem.",
+   "s": 84.815,
+   "e": 87.374
+  },
+  {
+   "text": "Tapi dari dahan paling rendah,",
+   "s": 87.374,
+   "e": 89.22
+  },
+  {
+   "text": "dua mata merah itu masih menatap ke arah rumahnya.",
+   "s": 89.479,
+   "e": 92.55
+  }
+ ]
+}
