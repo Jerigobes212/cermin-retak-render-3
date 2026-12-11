@@ -1,0 +1,347 @@
+{
+ "duration": 99.835792,
+ "frames30": 2995,
+ "source": "silence-align (cost 4.63)",
+ "segments": [
+  [
+   0.0,
+   3.966042
+  ],
+  [
+   4.500333,
+   14.05225
+  ],
+  [
+   14.43775,
+   22.589083
+  ],
+  [
+   23.347583,
+   25.722875
+  ],
+  [
+   26.106875,
+   32.196667
+  ],
+  [
+   32.639792,
+   34.290375
+  ],
+  [
+   34.636083,
+   41.857083
+  ],
+  [
+   42.221958,
+   51.0445
+  ],
+  [
+   51.472333,
+   54.256375
+  ],
+  [
+   54.588875,
+   58.712083
+  ],
+  [
+   59.137417,
+   62.3735
+  ],
+  [
+   62.728792,
+   63.633292
+  ],
+  [
+   63.920083,
+   65.641042
+  ],
+  [
+   65.912958,
+   67.615083
+  ],
+  [
+   67.900292,
+   74.51475
+  ],
+  [
+   74.918875,
+   75.338792
+  ],
+  [
+   75.589417,
+   78.919
+  ],
+  [
+   79.228958,
+   83.071917
+  ],
+  [
+   83.550292,
+   92.945667
+  ],
+  [
+   93.246083,
+   96.443417
+  ],
+  [
+   96.73425,
+   97.731208
+  ],
+  [
+   97.982792,
+   99.835792
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Lelaki itu melambaikan tangan.",
+   "s": 0.0,
+   "e": 2.12
+  },
+  {
+   "text": "Di tanjakan yang sepi itu.",
+   "s": 2.12,
+   "e": 3.966
+  },
+  {
+   "text": "Pakde sopir ambulans itu pulang larut malam,",
+   "s": 4.5,
+   "e": 7.347
+  },
+  {
+   "text": "melewati Tanjakan Emen yang sepi dan menanjak,",
+   "s": 7.347,
+   "e": 10.32
+  },
+  {
+   "text": "lampu depan ambulansnya menerangi jalan tanah di depannya.",
+   "s": 10.32,
+   "e": 14.052
+  },
+  {
+   "text": "Di tepi jalan,",
+   "s": 14.438,
+   "e": 15.35
+  },
+  {
+   "text": "di bawah pohon yang condong ke jalan,",
+   "s": 15.35,
+   "e": 17.662
+  },
+  {
+   "text": "seorang lelaki berdiri diam,",
+   "s": 17.662,
+   "e": 19.426
+  },
+  {
+   "text": "berpakaian lama,",
+   "s": 19.426,
+   "e": 20.46
+  },
+  {
+   "text": "satu tangannya terangkat melambai.",
+   "s": 20.46,
+   "e": 22.589
+  },
+  {
+   "text": "Pakde menginjak rem.",
+   "s": 23.348,
+   "e": 24.595
+  },
+  {
+   "text": "Ambulans berhenti.",
+   "s": 24.595,
+   "e": 25.723
+  },
+  {
+   "text": "Lelaki itu berjalan pelan ke pintu ambulans,",
+   "s": 26.107,
+   "e": 29.086
+  },
+  {
+   "text": "lalu menunjuk ke bawah tanjakan,",
+   "s": 29.086,
+   "e": 31.27
+  },
+  {
+   "text": "ke arah desa.",
+   "s": 31.27,
+   "e": 32.197
+  },
+  {
+   "text": "Pakde membukakan pintu.",
+   "s": 32.64,
+   "e": 34.29
+  },
+  {
+   "text": "Lelaki itu duduk di kursi penumpang,",
+   "s": 34.636,
+   "e": 37.065
+  },
+  {
+   "text": "diam,",
+   "s": 37.065,
+   "e": 37.459
+  },
+  {
+   "text": "wajahnya pucat,",
+   "s": 37.459,
+   "e": 38.509
+  },
+  {
+   "text": "dua matanya besar menatap lurus ke jalan di depan.",
+   "s": 38.509,
+   "e": 41.857
+  },
+  {
+   "text": "Ambulans turun perlahan menyusuri tanjakan.",
+   "s": 42.222,
+   "e": 44.975
+  },
+  {
+   "text": "Lampu ambulans menyapu jalan yang menanjak,",
+   "s": 44.975,
+   "e": 47.728
+  },
+  {
+   "text": "dan bayangan pepohonan bergerak pelan di tepi jalan.",
+   "s": 47.728,
+   "e": 51.045
+  },
+  {
+   "text": "Sepanjang jalan,",
+   "s": 51.472,
+   "e": 52.548
+  },
+  {
+   "text": "lelaki itu tidak bergerak.",
+   "s": 52.548,
+   "e": 54.256
+  },
+  {
+   "text": "Ia hanya menatap ke depan,",
+   "s": 54.589,
+   "e": 56.093
+  },
+  {
+   "text": "seperti sudah hafal setiap tikungan jalan ini.",
+   "s": 56.093,
+   "e": 58.712
+  },
+  {
+   "text": "Di bawah tanjakan,",
+   "s": 59.137,
+   "e": 60.298
+  },
+  {
+   "text": "Pakde menoleh ke kursi penumpang.",
+   "s": 60.298,
+   "e": 62.373
+  },
+  {
+   "text": "Kursi itu kosong.",
+   "s": 62.729,
+   "e": 63.633
+  },
+  {
+   "text": "Lelaki itu sudah tidak ada.",
+   "s": 63.92,
+   "e": 65.641
+  },
+  {
+   "text": "Pakde turun dari ambulans.",
+   "s": 65.913,
+   "e": 67.615
+  },
+  {
+   "text": "Di tepi jalan,",
+   "s": 67.9,
+   "e": 68.967
+  },
+  {
+   "text": "di antara rumput liar,",
+   "s": 68.967,
+   "e": 70.603
+  },
+  {
+   "text": "berdiri batu nisan tua.",
+   "s": 70.603,
+   "e": 72.31
+  },
+  {
+   "text": "Di atasnya,",
+   "s": 72.31,
+   "e": 73.163
+  },
+  {
+   "text": "terukir satu nama.",
+   "s": 73.163,
+   "e": 74.515
+  },
+  {
+   "text": "Emen.",
+   "s": 74.919,
+   "e": 75.339
+  },
+  {
+   "text": "Sopir yang meninggal di tanjakan ini puluhan tahun lalu.",
+   "s": 75.589,
+   "e": 78.919
+  },
+  {
+   "text": "Malam ini,",
+   "s": 79.229,
+   "e": 80.012
+  },
+  {
+   "text": "ia hanya ingin diantar pulang sekali saja.",
+   "s": 80.012,
+   "e": 83.072
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 83.55,
+   "e": 84.464
+  },
+  {
+   "text": "Pakde membuka daftar penumpang ambulans.",
+   "s": 84.464,
+   "e": 87.139
+  },
+  {
+   "text": "Di baris paling bawah,",
+   "s": 87.139,
+   "e": 88.639
+  },
+  {
+   "text": "ada satu nama baru.",
+   "s": 88.639,
+   "e": 89.944
+  },
+  {
+   "text": "Nama yang sama dengan nama di batu nisan itu.",
+   "s": 89.944,
+   "e": 92.946
+  },
+  {
+   "text": "Malam ini,",
+   "s": 93.246,
+   "e": 93.964
+  },
+  {
+   "text": "Pakde pulang lewat tanjakan itu lagi.",
+   "s": 93.964,
+   "e": 96.443
+  },
+  {
+   "text": "Dan di tepi jalan,",
+   "s": 96.734,
+   "e": 97.731
+  },
+  {
+   "text": "ada yang melambaikan tangan.",
+   "s": 97.983,
+   "e": 99.836
+  }
+ ]
+}
