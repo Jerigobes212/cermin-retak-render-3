@@ -1,0 +1,376 @@
+{
+ "duration": 103.300083,
+ "frames30": 3099,
+ "source": "silence-align (cost 4.13)",
+ "segments": [
+  [
+   0.0,
+   2.191083
+  ],
+  [
+   2.453625,
+   3.746
+  ],
+  [
+   4.199917,
+   10.532042
+  ],
+  [
+   10.814,
+   16.372458
+  ],
+  [
+   16.704792,
+   32.113917
+  ],
+  [
+   32.389917,
+   42.316583
+  ],
+  [
+   42.568,
+   48.213708
+  ],
+  [
+   48.560875,
+   50.878917
+  ],
+  [
+   51.25475,
+   53.09125
+  ],
+  [
+   53.515875,
+   55.428917
+  ],
+  [
+   55.8245,
+   56.946333
+  ],
+  [
+   57.421917,
+   59.4355
+  ],
+  [
+   59.910917,
+   68.000792
+  ],
+  [
+   68.278417,
+   70.462125
+  ],
+  [
+   70.782875,
+   72.594042
+  ],
+  [
+   72.9865,
+   76.369667
+  ],
+  [
+   76.654958,
+   83.291167
+  ],
+  [
+   83.563208,
+   89.709458
+  ],
+  [
+   90.006958,
+   93.165875
+  ],
+  [
+   93.551833,
+   94.916125
+  ],
+  [
+   95.3305,
+   99.523375
+  ],
+  [
+   99.841375,
+   100.825083
+  ],
+  [
+   101.118167,
+   103.300083
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Cangkir darah itu kosong tiap pagi.",
+   "s": 0.0,
+   "e": 2.191
+  },
+  {
+   "text": "Lemarinya terkunci.",
+   "s": 2.454,
+   "e": 3.746
+  },
+  {
+   "text": "Slamet penjaga toko antik itu.",
+   "s": 4.2,
+   "e": 6.163
+  },
+  {
+   "text": "Tiap malam ia lembur menghitung stok,",
+   "s": 6.163,
+   "e": 8.569
+  },
+  {
+   "text": "dari rak depan sampai etalase.",
+   "s": 8.569,
+   "e": 10.532
+  },
+  {
+   "text": "Di etalase paling belakang,",
+   "s": 10.814,
+   "e": 12.563
+  },
+  {
+   "text": "di balik kaca berdebu,",
+   "s": 12.563,
+   "e": 13.999
+  },
+  {
+   "text": "duduk sesosok kecil berambut panjang.",
+   "s": 13.999,
+   "e": 16.372
+  },
+  {
+   "text": "Kulitnya kering seperti kayu.",
+   "s": 16.705,
+   "e": 18.689
+  },
+  {
+   "text": "Dua matanya besar,",
+   "s": 18.689,
+   "e": 19.945
+  },
+  {
+   "text": "menatap ke depan.",
+   "s": 19.945,
+   "e": 21.136
+  },
+  {
+   "text": "Dua lengan kecilnya terlipat di pangkuannya.",
+   "s": 21.136,
+   "e": 24.112
+  },
+  {
+   "text": "Slamet tidak pernah menyentuhnya.",
+   "s": 24.112,
+   "e": 26.36
+  },
+  {
+   "text": "Ia hanya meletakkan satu cangkir kecil di depan etalase itu tiap malam.",
+   "s": 26.36,
+   "e": 31.122
+  },
+  {
+   "text": "Dan tiap pagi,",
+   "s": 31.122,
+   "e": 32.114
+  },
+  {
+   "text": "cangkir itu kosong.",
+   "s": 32.39,
+   "e": 33.798
+  },
+  {
+   "text": "Selalu kosong.",
+   "s": 33.798,
+   "e": 34.854
+  },
+  {
+   "text": "Padahal lemarinya terkunci,",
+   "s": 34.854,
+   "e": 36.825
+  },
+  {
+   "text": "dan kuncinya hanya ada di saku Slamet.",
+   "s": 36.825,
+   "e": 39.571
+  },
+  {
+   "text": "Malam kesembilan,",
+   "s": 39.571,
+   "e": 40.838
+  },
+  {
+   "text": "Slamet tidak pulang.",
+   "s": 40.838,
+   "e": 42.317
+  },
+  {
+   "text": "Ia duduk di balik rak,",
+   "s": 42.568,
+   "e": 44.011
+  },
+  {
+   "text": "menunggu,",
+   "s": 44.011,
+   "e": 44.638
+  },
+  {
+   "text": "sementara lampu toko yang hangat meredup satu demi satu.",
+   "s": 44.638,
+   "e": 48.214
+  },
+  {
+   "text": "Tengah malam,",
+   "s": 48.561,
+   "e": 49.438
+  },
+  {
+   "text": "dari etalase belakang,",
+   "s": 49.438,
+   "e": 50.879
+  },
+  {
+   "text": "terdengar suara kecil.",
+   "s": 51.255,
+   "e": 52.711
+  },
+  {
+   "text": "Srek.",
+   "s": 52.711,
+   "e": 53.091
+  },
+  {
+   "text": "Seperti bibir menyentuh cangkir.",
+   "s": 53.516,
+   "e": 55.429
+  },
+  {
+   "text": "Lalu sunyi lagi.",
+   "s": 55.825,
+   "e": 56.946
+  },
+  {
+   "text": "Slamet mengintip dari balik rak.",
+   "s": 57.422,
+   "e": 59.435
+  },
+  {
+   "text": "Sosok kecil itu duduk di tempatnya,",
+   "s": 59.911,
+   "e": 62.204
+  },
+  {
+   "text": "tidak bergerak.",
+   "s": 62.204,
+   "e": 63.223
+  },
+  {
+   "text": "Tapi dua matanya menatap ke arahnya.",
+   "s": 63.223,
+   "e": 65.58
+  },
+  {
+   "text": "Dan cangkir di depannya sudah kosong.",
+   "s": 65.58,
+   "e": 68.001
+  },
+  {
+   "text": "Malam itu,",
+   "s": 68.278,
+   "e": 69.136
+  },
+  {
+   "text": "Slamet mengerti.",
+   "s": 69.136,
+   "e": 70.462
+  },
+  {
+   "text": "Jenglot itu bukan pajangan.",
+   "s": 70.783,
+   "e": 72.594
+  },
+  {
+   "text": "Ia pemilik pertama toko ini,",
+   "s": 72.987,
+   "e": 74.678
+  },
+  {
+   "text": "yang mengecil karena sumpah.",
+   "s": 74.678,
+   "e": 76.37
+  },
+  {
+   "text": "Ia hanya minum setetes dari cangkir itu tiap malam,",
+   "s": 76.655,
+   "e": 79.973
+  },
+  {
+   "text": "dan sebagai gantinya,",
+   "s": 79.973,
+   "e": 81.377
+  },
+  {
+   "text": "ia menjaga toko dari pencuri.",
+   "s": 81.377,
+   "e": 83.291
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 83.563,
+   "e": 84.488
+  },
+  {
+   "text": "cahaya pagi masuk lewat jendela.",
+   "s": 84.488,
+   "e": 86.669
+  },
+  {
+   "text": "Di depan etalase,",
+   "s": 86.669,
+   "e": 87.859
+  },
+  {
+   "text": "seorang pencuri tergeletak.",
+   "s": 87.859,
+   "e": 89.709
+  },
+  {
+   "text": "Ia pingsan.",
+   "s": 90.007,
+   "e": 90.849
+  },
+  {
+   "text": "Dan rambutnya —",
+   "s": 90.849,
+   "e": 91.832
+  },
+  {
+   "text": "yang semalam hitam —",
+   "s": 91.832,
+   "e": 93.166
+  },
+  {
+   "text": "kini memutih semua.",
+   "s": 93.552,
+   "e": 94.916
+  },
+  {
+   "text": "Slamet menatap jenglot kecil itu.",
+   "s": 95.331,
+   "e": 97.668
+  },
+  {
+   "text": "Dua matanya menatap lurus.",
+   "s": 97.668,
+   "e": 99.523
+  },
+  {
+   "text": "Dan malam ini,",
+   "s": 99.841,
+   "e": 100.825
+  },
+  {
+   "text": "cangkir di depannya sudah menunggu.",
+   "s": 101.118,
+   "e": 103.3
+  }
+ ]
+}
