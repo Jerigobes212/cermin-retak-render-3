@@ -1,0 +1,325 @@
+{
+ "duration": 93.907208,
+ "frames30": 2817,
+ "source": "silence-align (cost 4.77)",
+ "segments": [
+  [
+   0.0,
+   2.038042
+  ],
+  [
+   2.316208,
+   3.981042
+  ],
+  [
+   4.541917,
+   18.912125
+  ],
+  [
+   19.501792,
+   22.362833
+  ],
+  [
+   22.839042,
+   27.037333
+  ],
+  [
+   27.406333,
+   28.606083
+  ],
+  [
+   28.870042,
+   35.95225
+  ],
+  [
+   36.370292,
+   37.868708
+  ],
+  [
+   38.265875,
+   42.912708
+  ],
+  [
+   43.171417,
+   50.270167
+  ],
+  [
+   50.694542,
+   53.538083
+  ],
+  [
+   53.790583,
+   57.517625
+  ],
+  [
+   57.8595,
+   60.673833
+  ],
+  [
+   60.993,
+   66.060333
+  ],
+  [
+   66.617583,
+   71.0725
+  ],
+  [
+   71.610875,
+   77.471
+  ],
+  [
+   77.757833,
+   84.987542
+  ],
+  [
+   85.301292,
+   91.41125
+  ],
+  [
+   91.698458,
+   93.907208
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Babi hitam itu datang tiap malam.",
+   "s": 0.0,
+   "e": 2.038
+  },
+  {
+   "text": "Uang panen selalu berkurang.",
+   "s": 2.316,
+   "e": 3.981
+  },
+  {
+   "text": "Pak Mandor menjaga kebun tebu di tepi kampung.",
+   "s": 4.542,
+   "e": 7.333
+  },
+  {
+   "text": "Sore itu ia menghitung uang hasil panen di gubuk kecil,",
+   "s": 7.333,
+   "e": 10.658
+  },
+  {
+   "text": "lalu menyimpannya rapat-rapat.",
+   "s": 10.658,
+   "e": 12.499
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 12.499,
+   "e": 13.33
+  },
+  {
+   "text": "uang itu berkurang sepuluh ribu.",
+   "s": 13.33,
+   "e": 15.29
+  },
+  {
+   "text": "Padahal gubuk terkunci,",
+   "s": 15.29,
+   "e": 16.715
+  },
+  {
+   "text": "dan tidak ada orang lain yang masuk.",
+   "s": 16.715,
+   "e": 18.912
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 19.502,
+   "e": 20.346
+  },
+  {
+   "text": "Pak Mandor menunggu di antara batang tebu.",
+   "s": 20.346,
+   "e": 22.363
+  },
+  {
+   "text": "Bulan terang,",
+   "s": 22.839,
+   "e": 23.716
+  },
+  {
+   "text": "angin pelan,",
+   "s": 23.716,
+   "e": 24.531
+  },
+  {
+   "text": "daun tebu bergesekan di atas kepalanya.",
+   "s": 24.531,
+   "e": 27.037
+  },
+  {
+   "text": "Menjelang tengah malam,",
+   "s": 27.406,
+   "e": 28.606
+  },
+  {
+   "text": "terdengar suara mengorek tanah di tepi kebun.",
+   "s": 28.87,
+   "e": 31.476
+  },
+  {
+   "text": "Seekor babi hitam besar sedang mengorek-ngorek tanah,",
+   "s": 31.476,
+   "e": 34.536
+  },
+  {
+   "text": "membelakangi Pak Mandor.",
+   "s": 34.536,
+   "e": 35.952
+  },
+  {
+   "text": "Pak Mandor menahan napas.",
+   "s": 36.37,
+   "e": 37.869
+  },
+  {
+   "text": "Babi itu berhenti,",
+   "s": 38.266,
+   "e": 39.459
+  },
+  {
+   "text": "menoleh pelan,",
+   "s": 39.459,
+   "e": 40.401
+  },
+  {
+   "text": "matanya besar menatap lurus ke arahnya.",
+   "s": 40.401,
+   "e": 42.913
+  },
+  {
+   "text": "Lalu babi itu berjalan masuk ke gelapnya kebun.",
+   "s": 43.171,
+   "e": 46.059
+  },
+  {
+   "text": "Pak Mandor mengikutinya dari jauh,",
+   "s": 46.059,
+   "e": 48.165
+  },
+  {
+   "text": "langkah demi langkah,",
+   "s": 48.165,
+   "e": 49.488
+  },
+  {
+   "text": "tanpa suara.",
+   "s": 49.488,
+   "e": 50.27
+  },
+  {
+   "text": "Di tengah kebun,",
+   "s": 50.695,
+   "e": 51.624
+  },
+  {
+   "text": "babi itu berhenti di tanah kosong.",
+   "s": 51.624,
+   "e": 53.538
+  },
+  {
+   "text": "Pak Mandor bersembunyi di balik batang tebu,",
+   "s": 53.791,
+   "e": 56.187
+  },
+  {
+   "text": "mengintip dari celahnya.",
+   "s": 56.187,
+   "e": 57.518
+  },
+  {
+   "text": "Saat ia mengintip lagi,",
+   "s": 57.859,
+   "e": 59.21
+  },
+  {
+   "text": "babi itu sudah tidak ada.",
+   "s": 59.21,
+   "e": 60.674
+  },
+  {
+   "text": "Yang duduk di tanah itu seorang lelaki bersarung,",
+   "s": 60.993,
+   "e": 63.777
+  },
+  {
+   "text": "membungkuk menghitung uang di kegelapan.",
+   "s": 63.777,
+   "e": 66.06
+  },
+  {
+   "text": "Lelaki itu menoleh.",
+   "s": 66.618,
+   "e": 67.89
+  },
+  {
+   "text": "Matanya besar,",
+   "s": 67.89,
+   "e": 68.845
+  },
+  {
+   "text": "sama persis dengan mata babi tadi.",
+   "s": 68.845,
+   "e": 71.072
+  },
+  {
+   "text": "Pak Mandor mundur,",
+   "s": 71.611,
+   "e": 72.724
+  },
+  {
+   "text": "lalu lari pulang tanpa menoleh lagi.",
+   "s": 72.724,
+   "e": 74.893
+  },
+  {
+   "text": "Malam itu ia tidak berani kembali ke kebun.",
+   "s": 74.893,
+   "e": 77.471
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 77.758,
+   "e": 78.686
+  },
+  {
+   "text": "lelaki itu tidak ada.",
+   "s": 78.686,
+   "e": 80.146
+  },
+  {
+   "text": "Jejaknya berubah dari jejak babi jadi jejak manusia.",
+   "s": 80.146,
+   "e": 83.661
+  },
+  {
+   "text": "Tapi di tepi kebun,",
+   "s": 83.661,
+   "e": 84.988
+  },
+  {
+   "text": "koin-koin berserakan di tanah yang terkorek.",
+   "s": 85.301,
+   "e": 88.051
+  },
+  {
+   "text": "Dan uang panen berkurang lagi sepuluh ribu.",
+   "s": 88.051,
+   "e": 90.739
+  },
+  {
+   "text": "Malam ini,",
+   "s": 90.739,
+   "e": 91.411
+  },
+  {
+   "text": "babi hitam itu pasti datang lagi.",
+   "s": 91.698,
+   "e": 93.907
+  }
+ ]
+}
