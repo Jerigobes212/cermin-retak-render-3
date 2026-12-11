@@ -17,6 +17,7 @@ import { JanganMenunjukKuburan, JANGAN_MENUNJUK_KUBURAN_FRAMES } from "./videos/
 import { JailangkungBalaiDesa, JAILANGKUNG_BALAI_DESA_FRAMES } from "./videos/stok-ep34-jailangkung-balai-desa/JailangkungBalaiDesa";
 import { BabiNgepet, BABI_NGEPET_FRAMES } from "./videos/stok-ep36-babi-ngepet/BabiNgepet";
 import { JanganAmbilBungaKamboja, JANGAN_AMBIL_BUNGA_KAMBOJA_FRAMES } from "./videos/stok-ep41-jangan-ambil-bunga-kamboja/JanganAmbilBungaKamboja";
+import { RumahHantuDarmo, RUMAH_HANTU_DARMO_FRAMES } from "./videos/stok-ep44-rumah-hantu-darmo/RumahHantuDarmo";
 
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
@@ -39,5 +40,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="JailangkungBalaiDesa" component={JailangkungBalaiDesa} durationInFrames={JAILANGKUNG_BALAI_DESA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BabiNgepet" component={BabiNgepet} durationInFrames={BABI_NGEPET_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="JanganAmbilBungaKamboja" component={JanganAmbilBungaKamboja} durationInFrames={JANGAN_AMBIL_BUNGA_KAMBOJA_FRAMES} fps={30} width={1080} height={1920} />
-  </>
+    <Composition id="RumahHantuDarmo" component={RumahHantuDarmo} durationInFrames={RUMAH_HANTU_DARMO_FRAMES} fps={30} width={1080} height={1920} />
+    </>
 );

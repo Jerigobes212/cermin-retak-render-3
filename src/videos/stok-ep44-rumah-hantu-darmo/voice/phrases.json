@@ -1,0 +1,326 @@
+{
+ "duration": 93.264375,
+ "frames30": 2798,
+ "source": "silence-align (cost 4.82)",
+ "segments": [
+  [
+   0.0,
+   1.899458
+  ],
+  [
+   2.184625,
+   4.252
+  ],
+  [
+   4.657125,
+   7.600833
+  ],
+  [
+   8.08125,
+   14.880625
+  ],
+  [
+   15.483167,
+   16.476875
+  ],
+  [
+   16.895208,
+   19.83075
+  ],
+  [
+   20.362292,
+   23.441042
+  ],
+  [
+   23.915125,
+   25.956708
+  ],
+  [
+   26.424167,
+   28.722167
+  ],
+  [
+   29.309417,
+   34.494417
+  ],
+  [
+   35.072167,
+   36.048
+  ],
+  [
+   36.522542,
+   38.642167
+  ],
+  [
+   39.007542,
+   41.589083
+  ],
+  [
+   42.011208,
+   44.753083
+  ],
+  [
+   45.437917,
+   47.617833
+  ],
+  [
+   48.216583,
+   54.451292
+  ],
+  [
+   55.055167,
+   58.801333
+  ],
+  [
+   59.087167,
+   60.965667
+  ],
+  [
+   61.397125,
+   64.5175
+  ],
+  [
+   64.943417,
+   68.738667
+  ],
+  [
+   69.15,
+   70.845125
+  ],
+  [
+   71.164625,
+   74.877333
+  ],
+  [
+   75.364125,
+   79.183833
+  ],
+  [
+   79.585083,
+   82.144083
+  ],
+  [
+   82.458875,
+   84.657042
+  ],
+  [
+   85.112792,
+   89.046958
+  ],
+  [
+   89.449667,
+   91.835708
+  ],
+  [
+   92.304,
+   93.264375
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Keluarga itu duduk di meja makan.",
+   "s": 0.0,
+   "e": 1.899
+  },
+  {
+   "text": "Rumah itu kosong tiga puluh tahun.",
+   "s": 2.185,
+   "e": 4.252
+  },
+  {
+   "text": "Agus adalah satpam rumah besar di Darmo,",
+   "s": 4.657,
+   "e": 7.024
+  },
+  {
+   "text": "Surabaya.",
+   "s": 7.024,
+   "e": 7.601
+  },
+  {
+   "text": "Rumah itu sudah tiga puluh tahun tidak berpenghuni,",
+   "s": 8.081,
+   "e": 11.003
+  },
+  {
+   "text": "tapi tiap malam Agus mendengar suara kursi digeser dari ruang makan.",
+   "s": 11.003,
+   "e": 14.881
+  },
+  {
+   "text": "Ia masuk perlahan.",
+   "s": 15.483,
+   "e": 16.477
+  },
+  {
+   "text": "Lampu gantung kuning menyala di atas meja kayu panjang.",
+   "s": 16.895,
+   "e": 19.831
+  },
+  {
+   "text": "Di ujung meja itu,",
+   "s": 20.362,
+   "e": 21.466
+  },
+  {
+   "text": "duduk seorang ibu berwajah pucat.",
+   "s": 21.466,
+   "e": 23.441
+  },
+  {
+   "text": "Dua matanya besar dan tidak berkedip.",
+   "s": 23.915,
+   "e": 25.957
+  },
+  {
+   "text": "Dua lengannya terlipat diam di pangkuannya.",
+   "s": 26.424,
+   "e": 28.722
+  },
+  {
+   "text": "Di kursi-kursi kosong di sekelilingnya,",
+   "s": 29.309,
+   "e": 31.343
+  },
+  {
+   "text": "bayangan-bayangan tipis duduk menghadap piring-piring kosong.",
+   "s": 31.343,
+   "e": 34.494
+  },
+  {
+   "text": "Ibu itu tidak menoleh.",
+   "s": 35.072,
+   "e": 36.048
+  },
+  {
+   "text": "Ia hanya menatap piring kosong di depannya,",
+   "s": 36.523,
+   "e": 38.642
+  },
+  {
+   "text": "seperti menunggu seseorang menyajikan makan malam.",
+   "s": 39.008,
+   "e": 41.589
+  },
+  {
+   "text": "Agus mundur ke pintu,",
+   "s": 42.011,
+   "e": 43.268
+  },
+  {
+   "text": "dan suara kursi berhenti.",
+   "s": 43.268,
+   "e": 44.753
+  },
+  {
+   "text": "Malam itu,",
+   "s": 45.438,
+   "e": 46.023
+  },
+  {
+   "text": "Agus tidak berani masuk lagi.",
+   "s": 46.023,
+   "e": 47.618
+  },
+  {
+   "text": "Warga lama bilang,",
+   "s": 48.217,
+   "e": 49.247
+  },
+  {
+   "text": "keluarga pemilik rumah itu meninggal pada malam ketika makan malam mereka tidak pernah tersaji.",
+   "s": 49.247,
+   "e": 54.451
+  },
+  {
+   "text": "Sejak itu,",
+   "s": 55.055,
+   "e": 55.68
+  },
+  {
+   "text": "mereka kembali tiap malam dan duduk di meja yang sama.",
+   "s": 55.68,
+   "e": 58.801
+  },
+  {
+   "text": "Bukan untuk menghantui siapa pun.",
+   "s": 59.087,
+   "e": 60.966
+  },
+  {
+   "text": "Mereka hanya menunggu makan malam yang belum pernah datang.",
+   "s": 61.397,
+   "e": 64.517
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 64.943,
+   "e": 65.933
+  },
+  {
+   "text": "satu piring nasi hangat sudah tersaji di meja itu.",
+   "s": 65.933,
+   "e": 68.739
+  },
+  {
+   "text": "Agus menunggu di luar ruang makan.",
+   "s": 69.15,
+   "e": 70.845
+  },
+  {
+   "text": "Terdengar satu kursi bergeser pelan,",
+   "s": 71.165,
+   "e": 73.493
+  },
+  {
+   "text": "lalu semuanya senyap.",
+   "s": 73.493,
+   "e": 74.877
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 75.364,
+   "e": 76.187
+  },
+  {
+   "text": "piring itu kosong dan bersih,",
+   "s": 76.187,
+   "e": 77.95
+  },
+  {
+   "text": "seperti baru dicuci.",
+   "s": 77.95,
+   "e": 79.184
+  },
+  {
+   "text": "Sejak pagi itu,",
+   "s": 79.585,
+   "e": 80.438
+  },
+  {
+   "text": "rumah Darmo tidak lagi berisik.",
+   "s": 80.438,
+   "e": 82.144
+  },
+  {
+   "text": "Tidak ada lagi suara kursi pada tengah malam.",
+   "s": 82.459,
+   "e": 84.657
+  },
+  {
+   "text": "Tapi satu kursi di meja itu selalu tertarik sedikit dari tempatnya.",
+   "s": 85.113,
+   "e": 89.047
+  },
+  {
+   "text": "Seolah masih ada tempat kosong yang disiapkan.",
+   "s": 89.45,
+   "e": 91.836
+  },
+  {
+   "text": "Untuk Agus.",
+   "s": 92.304,
+   "e": 93.264
+  }
+ ]
+}
