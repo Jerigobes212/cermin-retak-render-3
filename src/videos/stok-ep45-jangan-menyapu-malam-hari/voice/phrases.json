@@ -1,0 +1,368 @@
+{
+ "duration": 97.564417,
+ "frames30": 2927,
+ "source": "silence-align (cost 5.94)",
+ "segments": [
+  [
+   0.0,
+   1.81375
+  ],
+  [
+   2.202375,
+   3.692458
+  ],
+  [
+   4.179208,
+   6.100583
+  ],
+  [
+   6.504292,
+   11.023417
+  ],
+  [
+   11.55175,
+   14.196958
+  ],
+  [
+   14.54575,
+   16.320167
+  ],
+  [
+   16.62125,
+   18.330125
+  ],
+  [
+   18.692542,
+   21.110083
+  ],
+  [
+   21.779417,
+   23.5915
+  ],
+  [
+   24.051167,
+   27.82125
+  ],
+  [
+   28.425917,
+   29.36325
+  ],
+  [
+   29.626208,
+   31.762167
+  ],
+  [
+   32.220125,
+   35.650333
+  ],
+  [
+   36.14575,
+   37.941583
+  ],
+  [
+   38.373458,
+   40.435292
+  ],
+  [
+   40.83575,
+   42.769333
+  ],
+  [
+   43.086917,
+   48.224667
+  ],
+  [
+   48.508292,
+   50.73725
+  ],
+  [
+   51.016167,
+   52.136167
+  ],
+  [
+   52.447583,
+   55.749917
+  ],
+  [
+   56.104708,
+   59.164292
+  ],
+  [
+   59.51775,
+   61.562083
+  ],
+  [
+   61.8525,
+   68.39925
+  ],
+  [
+   68.908,
+   73.997917
+  ],
+  [
+   74.371167,
+   76.265042
+  ],
+  [
+   76.65475,
+   80.469917
+  ],
+  [
+   80.994958,
+   83.436625
+  ],
+  [
+   83.739875,
+   86.851833
+  ],
+  [
+   87.194125,
+   90.180292
+  ],
+  [
+   90.61625,
+   92.004333
+  ],
+  [
+   92.330625,
+   97.564417
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia menyapu pondoknya malam hari.",
+   "s": 0.0,
+   "e": 1.814
+  },
+  {
+   "text": "Paginya,",
+   "s": 2.202,
+   "e": 2.739
+  },
+  {
+   "text": "ikannya hilang.",
+   "s": 2.739,
+   "e": 3.692
+  },
+  {
+   "text": "Pakde petani tambak di tepi rawa.",
+   "s": 4.179,
+   "e": 6.101
+  },
+  {
+   "text": "Tiap sore ia memberi makan ikan bandengnya,",
+   "s": 6.504,
+   "e": 8.9
+  },
+  {
+   "text": "lalu tidur di pondok di atas pematang.",
+   "s": 8.9,
+   "e": 11.023
+  },
+  {
+   "text": "Malam itu,",
+   "s": 11.552,
+   "e": 12.184
+  },
+  {
+   "text": "lantai pondok penuh lumpur kering.",
+   "s": 12.184,
+   "e": 14.197
+  },
+  {
+   "text": "Sapu lidi bersandar di dinding.",
+   "s": 14.546,
+   "e": 16.32
+  },
+  {
+   "text": "Ia menyapu sampai larut malam,",
+   "s": 16.621,
+   "e": 18.33
+  },
+  {
+   "text": "padahal orang tua melarang menyapu setelah gelap.",
+   "s": 18.693,
+   "e": 21.11
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 21.779,
+   "e": 22.572
+  },
+  {
+   "text": "tambak itu sunyi.",
+   "s": 22.572,
+   "e": 23.591
+  },
+  {
+   "text": "Airnya tetap setinggi lutut,",
+   "s": 24.051,
+   "e": 25.591
+  },
+  {
+   "text": "tapi tidak ada ikan yang menyambar pakan.",
+   "s": 25.591,
+   "e": 27.821
+  },
+  {
+   "text": "Di pematang basah,",
+   "s": 28.426,
+   "e": 29.363
+  },
+  {
+   "text": "ada jejak kaki perempuan menuju pondok.",
+   "s": 29.626,
+   "e": 31.762
+  },
+  {
+   "text": "Jejak itu berhenti di samping sapu yang masih bersandar di dinding.",
+   "s": 32.22,
+   "e": 35.65
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 36.146,
+   "e": 37.096
+  },
+  {
+   "text": "Pakde menunggu.",
+   "s": 37.096,
+   "e": 37.942
+  },
+  {
+   "text": "Tengah malam,",
+   "s": 38.373,
+   "e": 39.248
+  },
+  {
+   "text": "air tambak beriak.",
+   "s": 39.248,
+   "e": 40.435
+  },
+  {
+   "text": "Seorang perempuan berdiri di pematang.",
+   "s": 40.836,
+   "e": 42.769
+  },
+  {
+   "text": "Rambutnya basah,",
+   "s": 43.087,
+   "e": 44.139
+  },
+  {
+   "text": "kulit lengannya bersisik perak,",
+   "s": 44.139,
+   "e": 46.12
+  },
+  {
+   "text": "dua matanya besar tidak berkedip.",
+   "s": 46.12,
+   "e": 48.225
+  },
+  {
+   "text": "Dua lengannya tergantung diam di sisinya.",
+   "s": 48.508,
+   "e": 50.737
+  },
+  {
+   "text": "Orang tua bilang,",
+   "s": 51.016,
+   "e": 52.136
+  },
+  {
+   "text": "penunggu tambak itu menjaga ikan Pakde sejak tambak digali.",
+   "s": 52.448,
+   "e": 55.75
+  },
+  {
+   "text": "Menyapu malam hari berarti membuang rezeki keluar rumah.",
+   "s": 56.105,
+   "e": 59.164
+  },
+  {
+   "text": "Jadi ia menyapu ikan Pakde pergi,",
+   "s": 59.518,
+   "e": 61.562
+  },
+  {
+   "text": "supaya Pakde mengerti rasanya kehilangan.",
+   "s": 61.852,
+   "e": 64.375
+  },
+  {
+   "text": "Di pematang,",
+   "s": 64.375,
+   "e": 65.156
+  },
+  {
+   "text": "Pakde berjanji tidak akan menyapu setelah gelap lagi.",
+   "s": 65.156,
+   "e": 68.399
+  },
+  {
+   "text": "Perempuan bersisik itu diam lama,",
+   "s": 68.908,
+   "e": 70.968
+  },
+  {
+   "text": "lalu berjalan masuk ke air tambak tanpa cipratan.",
+   "s": 70.968,
+   "e": 73.998
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 74.371,
+   "e": 75.151
+  },
+  {
+   "text": "tambak Pakde penuh.",
+   "s": 75.151,
+   "e": 76.265
+  },
+  {
+   "text": "Ikan bandeng menyambar pakan di mana-mana,",
+   "s": 76.655,
+   "e": 78.965
+  },
+  {
+   "text": "seolah tidak pernah hilang.",
+   "s": 78.965,
+   "e": 80.47
+  },
+  {
+   "text": "Tapi sapu di dinding pondok sudah patah dua.",
+   "s": 80.995,
+   "e": 83.437
+  },
+  {
+   "text": "Dua potongnya tergeletak sejajar di pematang basah.",
+   "s": 83.74,
+   "e": 86.852
+  },
+  {
+   "text": "Sejak itu,",
+   "s": 87.194,
+   "e": 87.851
+  },
+  {
+   "text": "Pakde tidak pernah menyapu malam hari.",
+   "s": 87.851,
+   "e": 90.18
+  },
+  {
+   "text": "Tapi tiap tengah malam,",
+   "s": 90.616,
+   "e": 92.004
+  },
+  {
+   "text": "terdengar suara sapu menyapu lantai pondok.",
+   "s": 92.331,
+   "e": 95.443
+  },
+  {
+   "text": "Padahal sapu itu sudah patah.",
+   "s": 95.443,
+   "e": 97.564
+  }
+ ]
+}
