@@ -1,0 +1,338 @@
+{
+ "duration": 94.600167,
+ "frames30": 2838,
+ "source": "silence-align (cost 6.68)",
+ "segments": [
+  [
+   0.0,
+   11.332333
+  ],
+  [
+   11.650167,
+   13.725208
+  ],
+  [
+   14.096583,
+   20.047375
+  ],
+  [
+   20.322167,
+   22.655583
+  ],
+  [
+   23.248542,
+   27.991083
+  ],
+  [
+   28.250958,
+   30.285417
+  ],
+  [
+   30.704667,
+   33.506542
+  ],
+  [
+   33.82425,
+   35.365542
+  ],
+  [
+   35.671542,
+   43.290083
+  ],
+  [
+   43.71625,
+   44.499375
+  ],
+  [
+   44.9415,
+   47.437167
+  ],
+  [
+   48.065875,
+   51.284542
+  ],
+  [
+   51.564333,
+   53.0135
+  ],
+  [
+   53.281542,
+   55.722833
+  ],
+  [
+   56.001042,
+   62.736292
+  ],
+  [
+   63.070875,
+   67.941208
+  ],
+  [
+   68.298,
+   70.655375
+  ],
+  [
+   70.960542,
+   79.54925
+  ],
+  [
+   79.980917,
+   84.290583
+  ],
+  [
+   84.609708,
+   87.145125
+  ],
+  [
+   87.568083,
+   94.600167
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia menyebut nama itu tengah malam.",
+   "s": 0.0,
+   "e": 2.144
+  },
+  {
+   "text": "Saf belakang terisi satu.",
+   "s": 2.144,
+   "e": 3.737
+  },
+  {
+   "text": "Pak Ilyas marbot masjid tua di ujung kampung.",
+   "s": 3.737,
+   "e": 6.554
+  },
+  {
+   "text": "Setiap malam sebelum subuh,",
+   "s": 6.554,
+   "e": 8.27
+  },
+  {
+   "text": "ia membersihkan serambi dan merapikan saf kosong.",
+   "s": 8.27,
+   "e": 11.332
+  },
+  {
+   "text": "Malam itu tepat pukul dua belas.",
+   "s": 11.65,
+   "e": 13.725
+  },
+  {
+   "text": "Sambil melipat sajadah saf paling belakang,",
+   "s": 14.097,
+   "e": 16.455
+  },
+  {
+   "text": "ia teringat Pak Saman,",
+   "s": 16.455,
+   "e": 17.689
+  },
+  {
+   "text": "jamaah tertua yang meninggal seminggu lalu.",
+   "s": 17.689,
+   "e": 20.047
+  },
+  {
+   "text": "Tanpa sadar,",
+   "s": 20.322,
+   "e": 21.081
+  },
+  {
+   "text": "ia menyebut namanya pelan.",
+   "s": 21.081,
+   "e": 22.656
+  },
+  {
+   "text": "\"Pak Saman,",
+   "s": 23.249,
+   "e": 23.973
+  },
+  {
+   "text": "saf Bapak masih saya rapikan.\"",
+   "s": 23.973,
+   "e": 25.949
+  },
+  {
+   "text": "Lampu serambi berkedip sekali.",
+   "s": 25.949,
+   "e": 27.991
+  },
+  {
+   "text": "Udara masjid terasa jauh lebih dingin.",
+   "s": 28.251,
+   "e": 30.285
+  },
+  {
+   "text": "Lalu dari saf belakang,",
+   "s": 30.705,
+   "e": 32.077
+  },
+  {
+   "text": "terdengar kain bergeser.",
+   "s": 32.077,
+   "e": 33.507
+  },
+  {
+   "text": "Pak Ilyas menoleh perlahan.",
+   "s": 33.824,
+   "e": 35.366
+  },
+  {
+   "text": "Di atas sajadah Pak Saman,",
+   "s": 35.672,
+   "e": 37.344
+  },
+  {
+   "text": "duduk sesosok pocong.",
+   "s": 37.344,
+   "e": 38.707
+  },
+  {
+   "text": "Dua mata besarnya menatap lurus ke depan.",
+   "s": 38.707,
+   "e": 41.308
+  },
+  {
+   "text": "Dua lengannya diam di pangkuan.",
+   "s": 41.308,
+   "e": 43.29
+  },
+  {
+   "text": "Ia tidak mendekat.",
+   "s": 43.716,
+   "e": 44.499
+  },
+  {
+   "text": "Hanya duduk,",
+   "s": 44.941,
+   "e": 45.662
+  },
+  {
+   "text": "seperti jamaah menunggu iqamah.",
+   "s": 45.662,
+   "e": 47.437
+  },
+  {
+   "text": "Orang tua berpesan,",
+   "s": 48.066,
+   "e": 49.041
+  },
+  {
+   "text": "jangan menyebut nama orang mati tengah malam.",
+   "s": 49.041,
+   "e": 51.285
+  },
+  {
+   "text": "Yang dipanggil bisa menjawab.",
+   "s": 51.564,
+   "e": 53.014
+  },
+  {
+   "text": "Pak Ilyas gemetar,",
+   "s": 53.282,
+   "e": 54.413
+  },
+  {
+   "text": "tetapi tidak berlari.",
+   "s": 54.413,
+   "e": 55.723
+  },
+  {
+   "text": "Pak Saman semasa hidup tidak pernah meninggalkan subuh berjamaah.",
+   "s": 56.001,
+   "e": 59.474
+  },
+  {
+   "text": "Mungkin ia hanya ingin menyelesaikan salat subuh terakhirnya.",
+   "s": 59.474,
+   "e": 62.736
+  },
+  {
+   "text": "Menjelang fajar,",
+   "s": 63.071,
+   "e": 64.081
+  },
+  {
+   "text": "Pak Ilyas berdiri di saf depan dan mengumandangkan iqamah pelan.",
+   "s": 64.081,
+   "e": 67.941
+  },
+  {
+   "text": "Di belakangnya,",
+   "s": 68.298,
+   "e": 69.136
+  },
+  {
+   "text": "kain putih itu ikut berdiri.",
+   "s": 69.136,
+   "e": 70.655
+  },
+  {
+   "text": "Mereka salat subuh bersama,",
+   "s": 70.961,
+   "e": 72.691
+  },
+  {
+   "text": "dalam masjid sunyi,",
+   "s": 72.691,
+   "e": 73.926
+  },
+  {
+   "text": "tanpa satu kata pun.",
+   "s": 73.926,
+   "e": 75.224
+  },
+  {
+   "text": "Saat salam terakhir selesai dan cahaya pagi masuk,",
+   "s": 75.224,
+   "e": 78.375
+  },
+  {
+   "text": "Pak Ilyas menoleh.",
+   "s": 78.375,
+   "e": 79.549
+  },
+  {
+   "text": "Saf belakang sudah kosong.",
+   "s": 79.981,
+   "e": 81.454
+  },
+  {
+   "text": "Hanya sajadah Pak Saman terlipat rapi di tempatnya.",
+   "s": 81.454,
+   "e": 84.291
+  },
+  {
+   "text": "Ketika disentuh,",
+   "s": 84.61,
+   "e": 85.547
+  },
+  {
+   "text": "kainnya masih terasa hangat.",
+   "s": 85.547,
+   "e": 87.145
+  },
+  {
+   "text": "Malam berikutnya,",
+   "s": 87.568,
+   "e": 88.708
+  },
+  {
+   "text": "Pak Ilyas tidak menyebut nama siapa pun.",
+   "s": 88.708,
+   "e": 91.306
+  },
+  {
+   "text": "Tapi dari saf belakang,",
+   "s": 91.306,
+   "e": 92.826
+  },
+  {
+   "text": "seseorang menyebut namanya.",
+   "s": 92.826,
+   "e": 94.6
+  }
+ ]
+}
