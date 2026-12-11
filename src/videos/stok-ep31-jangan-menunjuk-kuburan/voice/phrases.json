@@ -1,0 +1,344 @@
+{
+ "duration": 104.850167,
+ "frames30": 3146,
+ "source": "silence-align (cost 4.01)",
+ "segments": [
+  [
+   0.0,
+   3.963875
+  ],
+  [
+   4.286417,
+   13.738125
+  ],
+  [
+   14.078708,
+   21.281167
+  ],
+  [
+   21.561792,
+   32.415833
+  ],
+  [
+   32.693,
+   38.039375
+  ],
+  [
+   38.406625,
+   42.391125
+  ],
+  [
+   42.681917,
+   47.676125
+  ],
+  [
+   47.92625,
+   59.745292
+  ],
+  [
+   60.005958,
+   71.39175
+  ],
+  [
+   71.711458,
+   79.889375
+  ],
+  [
+   80.315542,
+   80.903708
+  ],
+  [
+   81.288667,
+   84.286208
+  ],
+  [
+   84.6085,
+   87.723125
+  ],
+  [
+   88.1415,
+   96.162917
+  ],
+  [
+   96.434042,
+   104.850167
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia menunjuk kuburan itu.",
+   "s": 0.0,
+   "e": 1.652
+  },
+  {
+   "text": "Malam ini,",
+   "s": 1.652,
+   "e": 2.378
+  },
+  {
+   "text": "bangku cadangan terisi.",
+   "s": 2.378,
+   "e": 3.964
+  },
+  {
+   "text": "Sore itu,",
+   "s": 4.286,
+   "e": 4.929
+  },
+  {
+   "text": "Mang Udin memotong rumput lapangan bola.",
+   "s": 4.929,
+   "e": 7.566
+  },
+  {
+   "text": "Matahari turun rendah,",
+   "s": 7.566,
+   "e": 9.044
+  },
+  {
+   "text": "cahaya keemasan menyelimuti lapangan,",
+   "s": 9.044,
+   "e": 11.488
+  },
+  {
+   "text": "dan kuburan tua di seberang pagar.",
+   "s": 11.488,
+   "e": 13.738
+  },
+  {
+   "text": "Sambil mendorong mesin pemotongnya,",
+   "s": 14.079,
+   "e": 16.089
+  },
+  {
+   "text": "Mang Udin menunjuk ke seberang,",
+   "s": 16.089,
+   "e": 17.875
+  },
+  {
+   "text": "tertawa,",
+   "s": 17.875,
+   "e": 18.378
+  },
+  {
+   "text": "seolah bercanda dengan yang tinggal di kuburan itu.",
+   "s": 18.378,
+   "e": 21.281
+  },
+  {
+   "text": "Malam turun,",
+   "s": 21.562,
+   "e": 22.417
+  },
+  {
+   "text": "tapi Mang Udin masih lembur.",
+   "s": 22.417,
+   "e": 24.325
+  },
+  {
+   "text": "Lampu lapangan menyala,",
+   "s": 24.325,
+   "e": 25.903
+  },
+  {
+   "text": "rumput berkilau,",
+   "s": 25.903,
+   "e": 27.022
+  },
+  {
+   "text": "dan bangku cadangan di tepi lapangan kosong.",
+   "s": 27.022,
+   "e": 29.982
+  },
+  {
+   "text": "Lalu Mang Udin mendengar bunyi aneh.",
+   "s": 29.982,
+   "e": 32.416
+  },
+  {
+   "text": "Bukan langkah kaki,",
+   "s": 32.693,
+   "e": 33.997
+  },
+  {
+   "text": "bukan angin,",
+   "s": 33.997,
+   "e": 34.845
+  },
+  {
+   "text": "hanya lompatan yang pelan mendekat dari kuburan.",
+   "s": 34.845,
+   "e": 38.039
+  },
+  {
+   "text": "Mang Udin menoleh ke bangku cadangan.",
+   "s": 38.407,
+   "e": 40.93
+  },
+  {
+   "text": "Di sana duduk pocong.",
+   "s": 40.93,
+   "e": 42.391
+  },
+  {
+   "text": "Kain kafannya putih,",
+   "s": 42.682,
+   "e": 44.062
+  },
+  {
+   "text": "dua matanya besar,",
+   "s": 44.062,
+   "e": 45.31
+  },
+  {
+   "text": "dua lengannya terlipat di pangkuan.",
+   "s": 45.31,
+   "e": 47.676
+  },
+  {
+   "text": "Pocong itu tidak bergerak,",
+   "s": 47.926,
+   "e": 49.699
+  },
+  {
+   "text": "tidak marah.",
+   "s": 49.699,
+   "e": 50.553
+  },
+  {
+   "text": "Ia hanya duduk di sana,",
+   "s": 50.553,
+   "e": 52.129
+  },
+  {
+   "text": "menatap Mang Udin tanpa berkedip.",
+   "s": 52.129,
+   "e": 54.361
+  },
+  {
+   "text": "Mang Udin hendak menurunkan tangannya,",
+   "s": 54.361,
+   "e": 56.922
+  },
+  {
+   "text": "tapi jari telunjuknya tak bisa digerakkan.",
+   "s": 56.922,
+   "e": 59.745
+  },
+  {
+   "text": "Jari itu kebas,",
+   "s": 60.006,
+   "e": 60.996
+  },
+  {
+   "text": "seolah masih menunjuk kuburan.",
+   "s": 60.996,
+   "e": 62.914
+  },
+  {
+   "text": "Dan Mang Udin mengerti.",
+   "s": 62.914,
+   "e": 64.399
+  },
+  {
+   "text": "Pocong itu bukan marah.",
+   "s": 64.399,
+   "e": 65.884
+  },
+  {
+   "text": "Ia hanya ingin tangan itu diturunkan,",
+   "s": 65.884,
+   "e": 68.236
+  },
+  {
+   "text": "dan kata permisi diucapkan.",
+   "s": 68.236,
+   "e": 69.969
+  },
+  {
+   "text": "Dengan tangan kirinya,",
+   "s": 69.969,
+   "e": 71.392
+  },
+  {
+   "text": "Mang Udin menurunkan tangan kanannya yang kebas,",
+   "s": 71.711,
+   "e": 75.289
+  },
+  {
+   "text": "menunduk dalam-dalam,",
+   "s": 75.289,
+   "e": 76.896
+  },
+  {
+   "text": "dan mengucapkan permisi ke arah kuburan.",
+   "s": 76.896,
+   "e": 79.889
+  },
+  {
+   "text": "Hening.",
+   "s": 80.316,
+   "e": 80.904
+  },
+  {
+   "text": "Lalu,",
+   "s": 81.289,
+   "e": 81.68
+  },
+  {
+   "text": "jari itu perlahan bisa digerakkan lagi.",
+   "s": 81.68,
+   "e": 84.286
+  },
+  {
+   "text": "Pocong itu mengangguk kecil,",
+   "s": 84.609,
+   "e": 86.415
+  },
+  {
+   "text": "lalu melompat pergi.",
+   "s": 86.415,
+   "e": 87.723
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 88.141,
+   "e": 89.093
+  },
+  {
+   "text": "bangku cadangan itu kosong.",
+   "s": 89.093,
+   "e": 90.997
+  },
+  {
+   "text": "Tapi di tanah,",
+   "s": 90.997,
+   "e": 92.016
+  },
+  {
+   "text": "jejak lompatan berderet rapi dari bangku itu menuju kuburan.",
+   "s": 92.016,
+   "e": 96.163
+  },
+  {
+   "text": "Sejak malam itu,",
+   "s": 96.434,
+   "e": 97.518
+  },
+  {
+   "text": "Mang Udin tak pernah lagi menunjuk ke seberang.",
+   "s": 97.518,
+   "e": 100.578
+  },
+  {
+   "text": "Karena ia tahu,",
+   "s": 100.578,
+   "e": 101.598
+  },
+  {
+   "text": "bangku cadangan itu tak pernah benar-benar kosong.",
+   "s": 101.598,
+   "e": 104.85
+  }
+ ]
+}

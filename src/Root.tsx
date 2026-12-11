@@ -13,6 +13,7 @@ import { GenderuwoPohonAsem, GENDERUWO_POHON_ASEM_FRAMES } from "./videos/stok-e
 import { SusterNgesotRumahSakit, SUSTER_NGESOT_RUMAH_SAKIT_FRAMES } from "./videos/stok-ep24-suster-ngesot-rumah-sakit/SusterNgesotRumahSakit";
 import { Jenglot, JENGLOT_FRAMES } from "./videos/stok-ep27-jenglot/Jenglot";
 import { TanjakanEmen, TANJAKAN_EMEN_FRAMES } from "./videos/stok-ep29-tanjakan-emen/TanjakanEmen";
+import { JanganMenunjukKuburan, JANGAN_MENUNJUK_KUBURAN_FRAMES } from "./videos/stok-ep31-jangan-menunjuk-kuburan/JanganMenunjukKuburan";
 
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
@@ -31,5 +32,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SusterNgesotRumahSakit" component={SusterNgesotRumahSakit} durationInFrames={SUSTER_NGESOT_RUMAH_SAKIT_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Jenglot" component={Jenglot} durationInFrames={JENGLOT_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="TanjakanEmen" component={TanjakanEmen} durationInFrames={TANJAKAN_EMEN_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="JanganMenunjukKuburan" component={JanganMenunjukKuburan} durationInFrames={JANGAN_MENUNJUK_KUBURAN_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );
