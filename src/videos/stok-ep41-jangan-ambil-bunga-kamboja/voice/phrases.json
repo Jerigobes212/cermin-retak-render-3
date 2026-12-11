@@ -1,0 +1,339 @@
+{
+ "duration": 95.585792,
+ "frames30": 2868,
+ "source": "silence-align (cost 6.72)",
+ "segments": [
+  [
+   0.0,
+   3.465333
+  ],
+  [
+   3.740083,
+   6.164458
+  ],
+  [
+   6.445833,
+   11.648917
+  ],
+  [
+   11.912958,
+   15.2155
+  ],
+  [
+   15.711208,
+   18.854292
+  ],
+  [
+   19.152417,
+   21.859208
+  ],
+  [
+   22.145417,
+   23.382083
+  ],
+  [
+   23.740917,
+   25.126333
+  ],
+  [
+   25.514,
+   28.141917
+  ],
+  [
+   28.531958,
+   32.573458
+  ],
+  [
+   32.844958,
+   37.365
+  ],
+  [
+   37.643375,
+   48.62925
+  ],
+  [
+   48.937833,
+   52.930458
+  ],
+  [
+   53.507042,
+   56.833375
+  ],
+  [
+   57.393042,
+   64.149583
+  ],
+  [
+   64.543417,
+   65.870417
+  ],
+  [
+   66.139125,
+   67.72875
+  ],
+  [
+   68.020667,
+   70.234833
+  ],
+  [
+   70.787417,
+   74.350208
+  ],
+  [
+   74.722875,
+   76.673125
+  ],
+  [
+   76.970667,
+   83.491208
+  ],
+  [
+   83.94925,
+   85.733167
+  ],
+  [
+   86.131,
+   88.380833
+  ],
+  [
+   88.840333,
+   92.739958
+  ],
+  [
+   93.076417,
+   95.585792
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Ia memetik bunga kamboja itu.",
+   "s": 0.0,
+   "e": 1.824
+  },
+  {
+   "text": "Pohonnya sudah tua sekali.",
+   "s": 1.824,
+   "e": 3.465
+  },
+  {
+   "text": "Pak Sadap menyadap karet sebelum subuh.",
+   "s": 3.74,
+   "e": 6.164
+  },
+  {
+   "text": "Kebun itu gelap dan sunyi,",
+   "s": 6.446,
+   "e": 8.18
+  },
+  {
+   "text": "hanya deretan batang karet yang rapat.",
+   "s": 8.18,
+   "e": 10.685
+  },
+  {
+   "text": "Di tepi kebun,",
+   "s": 10.685,
+   "e": 11.649
+  },
+  {
+   "text": "ada pohon kamboja tua yang tidak pernah ditebang siapa pun.",
+   "s": 11.913,
+   "e": 15.216
+  },
+  {
+   "text": "Orang kampung selalu berpesan,",
+   "s": 15.711,
+   "e": 17.391
+  },
+  {
+   "text": "jangan mengambil bunganya.",
+   "s": 17.391,
+   "e": 18.854
+  },
+  {
+   "text": "Bunga yang jatuh saja dibiarkan membusuk di tanah.",
+   "s": 19.152,
+   "e": 21.859
+  },
+  {
+   "text": "Tetapi pagi itu,",
+   "s": 22.145,
+   "e": 23.382
+  },
+  {
+   "text": "Pak Sadap teringat istrinya.",
+   "s": 23.741,
+   "e": 25.126
+  },
+  {
+   "text": "Ia ingin istrinya mencium harum bunga itu.",
+   "s": 25.514,
+   "e": 28.142
+  },
+  {
+   "text": "Keesokan harinya,",
+   "s": 28.532,
+   "e": 29.618
+  },
+  {
+   "text": "sebelum subuh,",
+   "s": 29.618,
+   "e": 30.523
+  },
+  {
+   "text": "Pak Sadap kembali ke kebun karet.",
+   "s": 30.523,
+   "e": 32.573
+  },
+  {
+   "text": "Alat sadapnya tergeletak diam di samping batang,",
+   "s": 32.845,
+   "e": 35.579
+  },
+  {
+   "text": "dan mangkuk getah masih kosong.",
+   "s": 35.579,
+   "e": 37.365
+  },
+  {
+   "text": "Ia duduk beristirahat,",
+   "s": 37.643,
+   "e": 39.194
+  },
+  {
+   "text": "kedua tangannya terlipat di pangkuan.",
+   "s": 39.194,
+   "e": 41.755
+  },
+  {
+   "text": "Saat itulah ia melihatnya.",
+   "s": 41.755,
+   "e": 43.574
+  },
+  {
+   "text": "Di bawah pohon kamboja,",
+   "s": 43.574,
+   "e": 45.192
+  },
+  {
+   "text": "perempuan bergaun putih berdiri diam menghadapnya.",
+   "s": 45.192,
+   "e": 48.629
+  },
+  {
+   "text": "Rambutnya panjang terurai,",
+   "s": 48.938,
+   "e": 50.571
+  },
+  {
+   "text": "dan matanya yang besar tidak berkedip.",
+   "s": 50.571,
+   "e": 52.93
+  },
+  {
+   "text": "Ia tidak bergerak,",
+   "s": 53.507,
+   "e": 54.7
+  },
+  {
+   "text": "tidak bersuara,",
+   "s": 54.7,
+   "e": 55.704
+  },
+  {
+   "text": "hanya menatapnya.",
+   "s": 55.704,
+   "e": 56.833
+  },
+  {
+   "text": "Pak Sadap teringat pesan orang tua dulu.",
+   "s": 57.393,
+   "e": 59.823
+  },
+  {
+   "text": "Jauh sebelum kebun itu dibuka,",
+   "s": 59.823,
+   "e": 61.66
+  },
+  {
+   "text": "ada perempuan dikubur di bawah pohon itu.",
+   "s": 61.66,
+   "e": 64.15
+  },
+  {
+   "text": "Bunga-bunga itu miliknya.",
+   "s": 64.543,
+   "e": 65.87
+  },
+  {
+   "text": "Siapa pun yang mengambilnya,",
+   "s": 66.139,
+   "e": 67.729
+  },
+  {
+   "text": "ia akan datang meminta bunganya kembali.",
+   "s": 68.021,
+   "e": 70.235
+  },
+  {
+   "text": "Dengan suara gemetar,",
+   "s": 70.787,
+   "e": 71.975
+  },
+  {
+   "text": "Pak Sadap berjanji mengembalikan bunga itu.",
+   "s": 71.975,
+   "e": 74.35
+  },
+  {
+   "text": "Perlahan,",
+   "s": 74.723,
+   "e": 75.296
+  },
+  {
+   "text": "perempuan itu menunduk,",
+   "s": 75.296,
+   "e": 76.673
+  },
+  {
+   "text": "lalu menghilang di antara batang karet.",
+   "s": 76.971,
+   "e": 79.553
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 79.553,
+   "e": 80.457
+  },
+  {
+   "text": "bunga kamboja itu ada di atas bantal istrinya.",
+   "s": 80.457,
+   "e": 83.491
+  },
+  {
+   "text": "Tidak ada yang memindahkannya ke sana.",
+   "s": 83.949,
+   "e": 85.733
+  },
+  {
+   "text": "Pak Sadap bergegas kembali ke tepi kebun.",
+   "s": 86.131,
+   "e": 88.381
+  },
+  {
+   "text": "Di pohon kamboja tua itu,",
+   "s": 88.84,
+   "e": 90.588
+  },
+  {
+   "text": "ada satu bunga baru yang mekar.",
+   "s": 90.588,
+   "e": 92.74
+  },
+  {
+   "text": "Bunga yang belum pernah mekar sebelumnya.",
+   "s": 93.076,
+   "e": 95.586
+  }
+ ]
+}
