@@ -1,0 +1,420 @@
+{
+ "duration": 98.6215,
+ "frames30": 2959,
+ "source": "silence-align (cost 5.59)",
+ "segments": [
+  [
+   0.0,
+   3.86075
+  ],
+  [
+   4.429125,
+   12.064708
+  ],
+  [
+   12.440625,
+   15.489125
+  ],
+  [
+   15.883333,
+   16.313083
+  ],
+  [
+   16.680625,
+   17.092083
+  ],
+  [
+   17.35075,
+   20.047083
+  ],
+  [
+   20.701292,
+   21.361083
+  ],
+  [
+   21.766625,
+   22.994958
+  ],
+  [
+   23.575083,
+   28.259292
+  ],
+  [
+   28.601875,
+   31.01525
+  ],
+  [
+   31.396583,
+   34.61725
+  ],
+  [
+   35.298583,
+   39.779958
+  ],
+  [
+   40.087083,
+   45.48975
+  ],
+  [
+   45.937125,
+   46.9685
+  ],
+  [
+   47.447792,
+   48.508042
+  ],
+  [
+   48.998125,
+   50.780333
+  ],
+  [
+   51.212125,
+   52.904667
+  ],
+  [
+   53.375458,
+   54.275583
+  ],
+  [
+   54.795083,
+   61.594333
+  ],
+  [
+   62.211792,
+   67.905083
+  ],
+  [
+   68.25325,
+   71.463458
+  ],
+  [
+   71.856167,
+   74.342833
+  ],
+  [
+   75.019917,
+   83.006542
+  ],
+  [
+   83.397708,
+   85.856542
+  ],
+  [
+   86.221458,
+   88.508292
+  ],
+  [
+   88.760625,
+   92.924708
+  ],
+  [
+   93.485583,
+   95.136875
+  ],
+  [
+   95.471875,
+   96.644583
+  ],
+  [
+   96.907542,
+   98.6215
+  ]
+ ],
+ "phrases": [
+  {
+   "text": "Suara itu seperti kain diseret.",
+   "s": 0.0,
+   "e": 2.167
+  },
+  {
+   "text": "Tapi koridor itu kosong.",
+   "s": 2.167,
+   "e": 3.861
+  },
+  {
+   "text": "Budi satpam rumah sakit itu.",
+   "s": 4.429,
+   "e": 6.215
+  },
+  {
+   "text": "Tiap malam ia ronda koridor lantai dua,",
+   "s": 6.215,
+   "e": 8.678
+  },
+  {
+   "text": "dari ujung ke ujung,",
+   "s": 8.678,
+   "e": 9.971
+  },
+  {
+   "text": "sampai lampu-lampu koridor padam.",
+   "s": 9.971,
+   "e": 12.065
+  },
+  {
+   "text": "Tiap malam juga,",
+   "s": 12.441,
+   "e": 13.366
+  },
+  {
+   "text": "tepat jam dua belas,",
+   "s": 13.366,
+   "e": 14.509
+  },
+  {
+   "text": "suara itu datang.",
+   "s": 14.509,
+   "e": 15.489
+  },
+  {
+   "text": "Srek.",
+   "s": 15.883,
+   "e": 16.313
+  },
+  {
+   "text": "Srek.",
+   "s": 16.681,
+   "e": 17.092
+  },
+  {
+   "text": "Srek.",
+   "s": 17.351,
+   "e": 17.776
+  },
+  {
+   "text": "Seperti kain diseret di lantai.",
+   "s": 17.776,
+   "e": 20.047
+  },
+  {
+   "text": "Budi berhenti.",
+   "s": 20.701,
+   "e": 21.361
+  },
+  {
+   "text": "Ia menajamkan telinga.",
+   "s": 21.767,
+   "e": 22.995
+  },
+  {
+   "text": "Koridor di depannya kosong.",
+   "s": 23.575,
+   "e": 25.175
+  },
+  {
+   "text": "Hanya deretan pintu tertutup dan lampu yang berkedip.",
+   "s": 25.175,
+   "e": 28.259
+  },
+  {
+   "text": "Malam ketujuh,",
+   "s": 28.602,
+   "e": 29.58
+  },
+  {
+   "text": "Budi tidak lagi diam.",
+   "s": 29.58,
+   "e": 31.015
+  },
+  {
+   "text": "Ia berjalan pelan ke ujung koridor,",
+   "s": 31.397,
+   "e": 33.431
+  },
+  {
+   "text": "mengikuti suara itu.",
+   "s": 33.431,
+   "e": 34.617
+  },
+  {
+   "text": "Di ujung koridor,",
+   "s": 35.299,
+   "e": 36.36
+  },
+  {
+   "text": "di bawah lampu paling redup,",
+   "s": 36.36,
+   "e": 38.07
+  },
+  {
+   "text": "ada suster berseragam putih.",
+   "s": 38.07,
+   "e": 39.78
+  },
+  {
+   "text": "Ia menyeret dirinya dengan dua lengan,",
+   "s": 40.087,
+   "e": 42.566
+  },
+  {
+   "text": "perlahan,",
+   "s": 42.566,
+   "e": 43.202
+  },
+  {
+   "text": "kain seragamnya terseret di lantai.",
+   "s": 43.202,
+   "e": 45.49
+  },
+  {
+   "text": "Budi membeku.",
+   "s": 45.937,
+   "e": 46.968
+  },
+  {
+   "text": "Suster itu menatapnya.",
+   "s": 47.448,
+   "e": 48.508
+  },
+  {
+   "text": "Dua matanya besar dan tenang.",
+   "s": 48.998,
+   "e": 50.78
+  },
+  {
+   "text": "Dan di bawah seragam putih itu —",
+   "s": 51.212,
+   "e": 52.905
+  },
+  {
+   "text": "tidak ada kaki.",
+   "s": 53.375,
+   "e": 54.276
+  },
+  {
+   "text": "Suster itu tidak mendekat.",
+   "s": 54.795,
+   "e": 56.364
+  },
+  {
+   "text": "Ia hanya mengangkat satu lengan,",
+   "s": 56.364,
+   "e": 58.282
+  },
+  {
+   "text": "menunjuk ke arah Budi,",
+   "s": 58.282,
+   "e": 59.618
+  },
+  {
+   "text": "lalu menunjuk lantai di depannya.",
+   "s": 59.618,
+   "e": 61.594
+  },
+  {
+   "text": "Dan malam itu,",
+   "s": 62.212,
+   "e": 63.101
+  },
+  {
+   "text": "Budi ingat.",
+   "s": 63.101,
+   "e": 63.813
+  },
+  {
+   "text": "Dua puluh tahun lalu,",
+   "s": 63.813,
+   "e": 65.118
+  },
+  {
+   "text": "ia anak kecil yang dirawat di rumah sakit ini.",
+   "s": 65.118,
+   "e": 67.905
+  },
+  {
+   "text": "Di koridor ini,",
+   "s": 68.253,
+   "e": 69.154
+  },
+  {
+   "text": "seorang suster menolongnya saat ia jatuh —",
+   "s": 69.154,
+   "e": 71.463
+  },
+  {
+   "text": "dan suster itu tidak pernah pulang lagi.",
+   "s": 71.856,
+   "e": 74.343
+  },
+  {
+   "text": "Suster itu tersenyum.",
+   "s": 75.02,
+   "e": 76.426
+  },
+  {
+   "text": "Lalu ia menyeret dirinya mundur,",
+   "s": 76.426,
+   "e": 78.534
+  },
+  {
+   "text": "perlahan,",
+   "s": 78.534,
+   "e": 79.173
+  },
+  {
+   "text": "ke dalam gelap ujung koridor,",
+   "s": 79.173,
+   "e": 81.09
+  },
+  {
+   "text": "sampai suara kain itu hilang.",
+   "s": 81.09,
+   "e": 83.007
+  },
+  {
+   "text": "Pagi harinya,",
+   "s": 83.398,
+   "e": 84.198
+  },
+  {
+   "text": "Budi kembali ke koridor itu.",
+   "s": 84.198,
+   "e": 85.857
+  },
+  {
+   "text": "Di lantai,",
+   "s": 86.221,
+   "e": 86.961
+  },
+  {
+   "text": "ada jejak seretan kain —",
+   "s": 86.961,
+   "e": 88.508
+  },
+  {
+   "text": "panjang,",
+   "s": 88.761,
+   "e": 89.328
+  },
+  {
+   "text": "lurus,",
+   "s": 89.328,
+   "e": 89.77
+  },
+  {
+   "text": "dari ujung koridor sampai ke depan pos satpamnya.",
+   "s": 89.77,
+   "e": 92.925
+  },
+  {
+   "text": "Malam ini,",
+   "s": 93.486,
+   "e": 94.134
+  },
+  {
+   "text": "Budi ronda lagi.",
+   "s": 94.134,
+   "e": 95.137
+  },
+  {
+   "text": "Dan di ujung koridor,",
+   "s": 95.472,
+   "e": 96.645
+  },
+  {
+   "text": "suara itu sudah menunggu.",
+   "s": 96.908,
+   "e": 98.621
+  }
+ ]
+}

@@ -10,6 +10,7 @@ import { PocongSekolah, POCONG_SEKOLAH_FRAMES } from "./videos/stok-ep12-pocong-
 import { JailangkungRumahTua, JAILANGKUNG_RUMAH_TUA_FRAMES } from "./videos/stok-ep15-jailangkung-rumah-tua/JailangkungRumahTua";
 import { PocongTerminal, POCONG_TERMINAL_FRAMES } from "./videos/stok-ep18-pocong-terminal/PocongTerminal";
 import { GenderuwoPohonAsem, GENDERUWO_POHON_ASEM_FRAMES } from "./videos/stok-ep21-genderuwo-pohon-asem/GenderuwoPohonAsem";
+import { SusterNgesotRumahSakit, SUSTER_NGESOT_RUMAH_SAKIT_FRAMES } from "./videos/stok-ep24-suster-ngesot-rumah-sakit/SusterNgesotRumahSakit";
 
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
@@ -25,5 +26,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="JailangkungRumahTua" component={JailangkungRumahTua} durationInFrames={JAILANGKUNG_RUMAH_TUA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="PocongTerminal" component={PocongTerminal} durationInFrames={POCONG_TERMINAL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="GenderuwoPohonAsem" component={GenderuwoPohonAsem} durationInFrames={GENDERUWO_POHON_ASEM_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="SusterNgesotRumahSakit" component={SusterNgesotRumahSakit} durationInFrames={SUSTER_NGESOT_RUMAH_SAKIT_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );
