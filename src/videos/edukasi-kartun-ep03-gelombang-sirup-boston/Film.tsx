@@ -7,7 +7,7 @@ import { WORDS, CHUNKS, CUES } from "./words";
 // mata besar, close-up 40-70%, outline stiker putih, subtitle bold kuning-putih,
 // kamera DIAM per shot, benda dunia ter-anchor, kaki napak + bayangan kontak,
 // arah lari searah hadap, dunia berlapis luas (pelabuhan, skyline, rel layang, jalan).
-export const FILM_FRAMES = 2542;
+export const FILM_FRAMES = 2677;
 const G = 1470;
 const hsh = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 const mod = (a: number, n: number) => ((a % n) + n) % n;
@@ -292,7 +292,8 @@ const shots: ShotDef[] = [
         <Harbor f={f} id="s1" rail={false} />
         <Wave front={front} h={640} f={f} />
         <Human x={runX} y={G + 96} s={1.02} {...RESIDENT} mood="surprised" blink={blinkAt(f, 1)} look={[10, 0]} walk={f / 2.6} sweat={0.9} />
-        <g transform={`translate(690 330) scale(${pop(f, 40)})`}><Sign x={0} y={0} text="56 km/jam!" s={0.92} /></g>
+        <g transform="translate(330 250)"><Sign x={0} y={0} text="Boston, 1919" s={0.8} /></g>
+        <g transform={`translate(700 470) scale(${pop(f, 40)})`}><Sign x={0} y={0} text="56 km/jam!" s={0.92} /></g>
         <Snow f={f} /><Vig id="s1" />
       </g>
     );
@@ -411,8 +412,9 @@ const shots: ShotDef[] = [
     <g>
       <Harbor f={f} id="s10" houses={false} rail={false} />
       <Tank x={540} w={680} h={960} f={f} painted={1} leak />
-      <Human x={170} y={G + 92} s={0.92} {...BOSS} mood="smug" blink={blinkAt(f, 15)} look={[10, 0]} armR={104} elbowR={-84} moustache />
+      <Human x={170} y={G + 92} s={0.92} {...BOSS} mood="smug" blink={blinkAt(f, 15)} look={[10, 0]} armR={128 + Math.sin(f / 4.5) * 26} elbowR={-18} moustache />
       <g transform={`translate(650 270) scale(${pop(f, 44)})`}><Sign x={0} y={0} text="CUMA DISAMARKAN" s={0.94} tone="#ffd9c4" /></g>
+      <g transform={`translate(240 640) scale(${pop(f, 16)})`}><Sign x={0} y={0} text="\"Cat saja.\"" s={0.66} /></g>
       <Snow f={f} /><Vig id="s10" />
     </g>
   )),
@@ -524,7 +526,27 @@ const shots: ShotDef[] = [
       <Snow f={f} n={16} /><Vig id="s17" />
     </g>
   )),
+  // 18 penutup debat: lalai vs zamannya
+  shot(17, (f) => (
+    <g>
+      <Harbor f={f} id="s18" warm rail={false} />
+      <Tank x={540} w={420} h={620} f={f} painted={1} />
+      <Human x={270} y={G + 92} s={1.0} {...RESIDENT} mood="determined" blink={blinkAt(f, 27)} look={[10, 0]} armR={118} elbowR={-20} />
+      <Human x={820} y={G + 92} s={1.0} facing={-1} {...BOSS} mood="smug" blink={blinkAt(f, 29)} look={[-10, 0]} armL={-118} elbowL={-20} moustache />
+      <g transform={`translate(270 560) scale(${pop(f, 30)})`}><Sign x={0} y={0} text="LALAI?" s={0.62} tone="#ffd9c4" /></g>
+      <g transform={`translate(820 560) scale(${pop(f, 62)})`}><Sign x={0} y={0} text="ZAMANNYA?" s={0.62} /></g>
+      <g transform={`translate(540 300) scale(${pop(f, 108)})`}><Sign x={0} y={0} text="KAMU TIM MANA?" s={0.96} /></g>
+      <Snow f={f} n={14} /><Vig id="s18" />
+    </g>
+  )),
 ];
+// cut punch-in ±2,5 dtk di shot panjang (cut, bukan gerak kamera; kamera tetap diam per sub-shot)
+[1, 4, 5, 14, 15].forEach((i) => {
+  const orig = shots[i].render;
+  shots[i] = { ...shots[i], render: (f, p) => (
+    <g transform={f > 76 ? "translate(-65 -115) scale(1.12)" : undefined}>{orig(f, p)}</g>
+  ) };
+});
 
 export const Film: React.FC = () => {
   const f = useCurrentFrame();
