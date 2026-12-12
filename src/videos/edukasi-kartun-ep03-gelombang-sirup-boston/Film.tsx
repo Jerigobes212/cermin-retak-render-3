@@ -414,7 +414,7 @@ const shots: ShotDef[] = [
       <Tank x={540} w={680} h={960} f={f} painted={1} leak />
       <Human x={170} y={G + 92} s={0.92} {...BOSS} mood="smug" blink={blinkAt(f, 15)} look={[10, 0]} armR={128 + Math.sin(f / 4.5) * 26} elbowR={-18} moustache />
       <g transform={`translate(650 270) scale(${pop(f, 44)})`}><Sign x={0} y={0} text="CUMA DISAMARKAN" s={0.94} tone="#ffd9c4" /></g>
-      <g transform={`translate(240 640) scale(${pop(f, 16)})`}><Sign x={0} y={0} text="\"Cat saja.\"" s={0.66} /></g>
+      <g transform={`translate(240 640) scale(${pop(f, 16)})`}><Sign x={0} y={0} text={'"Cat saja."'} s={0.66} /></g>
       <Snow f={f} /><Vig id="s10" />
     </g>
   )),
@@ -557,3 +557,4 @@ export const Film: React.FC = () => {
     </AbsoluteFill>
   );
 };
+// fix syntax papan Cat saja (amandemen beat diremehkan)
