@@ -24,6 +24,7 @@ import { JanganMenyebutNamaOrangMatiTengahMalam, JANGAN_MENYEBUT_NAMA_ORANG_MATI
 import { Film as TikTokEdu03Film, FILM_FRAMES as TikTokEdu03Frames } from "./videos/tiktok-edukasi-ep03-tambora-musim-panas/Film";
 import { Film as TikTokEdu06Film, FILM_FRAMES as TikTokEdu06Frames } from "./videos/tiktok-edukasi-ep06-catatan-curie/Film";
 import { Film as TikTokEdu09Film, FILM_FRAMES as TikTokEdu09Frames } from "./videos/tiktok-edukasi-ep09-borobudur-hilang/Film";
+import { Film as EduKartun03Film, FILM_FRAMES as EduKartun03Frames } from "./videos/edukasi-kartun-ep03-gelombang-sirup-boston/Film";
 // Register each new short here, e.g.:
 // <Composition id="MyShort" component={MyShort} durationInFrames={MY_FRAMES} fps={30} width={1080} height={1920} />
 export const RemotionRoot: React.FC = () => (
@@ -51,5 +52,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="TikTokEdu03" component={TikTokEdu03Film} durationInFrames={TikTokEdu03Frames} fps={30} width={1080} height={1920} />
     <Composition id="TikTokEdu06" component={TikTokEdu06Film} durationInFrames={TikTokEdu06Frames} fps={30} width={1080} height={1920} />
     <Composition id="TikTokEdu09" component={TikTokEdu09Film} durationInFrames={TikTokEdu09Frames} fps={30} width={1080} height={1920} />
+    <Composition id="EduKartun03" component={EduKartun03Film} durationInFrames={EduKartun03Frames} fps={30} width={1080} height={1920} />
   </>
 );
